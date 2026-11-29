@@ -1,0 +1,4096 @@
+{
+  "number": "UA 4474",
+  "origins": [
+    {
+      "airportIcao": "KEWR",
+      "class": "FlightAndHour",
+      "scheduledHourUtc": 0,
+      "medianDelay": "00:29:00",
+      "delayPercentiles": [
+        {
+          "percentile": 5,
+          "delay": "-00:01:00"
+        },
+        {
+          "percentile": 10,
+          "delay": "00:00:00"
+        },
+        {
+          "percentile": 15,
+          "delay": "00:00:00"
+        },
+        {
+          "percentile": 20,
+          "delay": "00:02:00"
+        },
+        {
+          "percentile": 25,
+          "delay": "00:08:00"
+        },
+        {
+          "percentile": 30,
+          "delay": "00:20:00"
+        },
+        {
+          "percentile": 35,
+          "delay": "00:20:00"
+        },
+        {
+          "percentile": 40,
+          "delay": "00:24:00"
+        },
+        {
+          "percentile": 45,
+          "delay": "00:26:00"
+        },
+        {
+          "percentile": 50,
+          "delay": "00:29:00"
+        },
+        {
+          "percentile": 55,
+          "delay": "00:42:00"
+        },
+        {
+          "percentile": 60,
+          "delay": "01:05:00"
+        },
+        {
+          "percentile": 65,
+          "delay": "01:17:00"
+        },
+        {
+          "percentile": 70,
+          "delay": "01:24:00"
+        },
+        {
+          "percentile": 75,
+          "delay": "01:29:00"
+        },
+        {
+          "percentile": 80,
+          "delay": "01:31:00"
+        },
+        {
+          "percentile": 85,
+          "delay": "01:36:00"
+        },
+        {
+          "percentile": 90,
+          "delay": "02:16:00"
+        },
+        {
+          "percentile": 95,
+          "delay": "03:52:00"
+        }
+      ],
+      "numConsideredFlights": 18,
+      "numFlightsDelayedBrackets": [
+        {
+          "delayedTo": "-02:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-02:00:00",
+          "delayedTo": "-01:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-01:00:00",
+          "delayedTo": "-00:30:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-00:30:00",
+          "delayedTo": "-00:15:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-00:15:00",
+          "delayedTo": "00:15:00",
+          "num": 5,
+          "percentage": 0.2778
+        },
+        {
+          "delayedFrom": "00:15:00",
+          "delayedTo": "00:30:00",
+          "num": 4,
+          "percentage": 0.2222
+        },
+        {
+          "delayedFrom": "00:30:00",
+          "delayedTo": "01:00:00",
+          "num": 1,
+          "percentage": 0.0556
+        },
+        {
+          "delayedFrom": "01:00:00",
+          "delayedTo": "02:00:00",
+          "num": 6,
+          "percentage": 0.3333
+        },
+        {
+          "delayedFrom": "02:00:00",
+          "num": 2,
+          "percentage": 0.1111
+        }
+      ],
+      "fromUtc": "2025-12-05 00:31",
+      "toUtc": "2026-03-05 00:31"
+    },
+    {
+      "airportIcao": "KEWR",
+      "class": "FlightAndHour",
+      "scheduledHourUtc": 18,
+      "medianDelay": "00:20:00",
+      "delayPercentiles": [
+        {
+          "percentile": 5,
+          "delay": "00:11:00"
+        },
+        {
+          "percentile": 10,
+          "delay": "00:11:00"
+        },
+        {
+          "percentile": 15,
+          "delay": "00:13:00"
+        },
+        {
+          "percentile": 20,
+          "delay": "00:13:00"
+        },
+        {
+          "percentile": 25,
+          "delay": "00:13:00"
+        },
+        {
+          "percentile": 30,
+          "delay": "00:13:00"
+        },
+        {
+          "percentile": 35,
+          "delay": "00:15:00"
+        },
+        {
+          "percentile": 40,
+          "delay": "00:16:00"
+        },
+        {
+          "percentile": 45,
+          "delay": "00:16:00"
+        },
+        {
+          "percentile": 50,
+          "delay": "00:20:00"
+        },
+        {
+          "percentile": 55,
+          "delay": "00:20:00"
+        },
+        {
+          "percentile": 60,
+          "delay": "00:22:00"
+        },
+        {
+          "percentile": 65,
+          "delay": "00:24:00"
+        },
+        {
+          "percentile": 70,
+          "delay": "00:28:00"
+        },
+        {
+          "percentile": 75,
+          "delay": "01:16:00"
+        },
+        {
+          "percentile": 80,
+          "delay": "01:19:00"
+        },
+        {
+          "percentile": 85,
+          "delay": "01:36:00"
+        },
+        {
+          "percentile": 90,
+          "delay": "01:51:00"
+        },
+        {
+          "percentile": 95,
+          "delay": "03:12:00"
+        }
+      ],
+      "numConsideredFlights": 21,
+      "numFlightsDelayedBrackets": [
+        {
+          "delayedTo": "-02:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-02:00:00",
+          "delayedTo": "-01:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-01:00:00",
+          "delayedTo": "-00:30:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-00:30:00",
+          "delayedTo": "-00:15:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-00:15:00",
+          "delayedTo": "00:15:00",
+          "num": 8,
+          "percentage": 0.381
+        },
+        {
+          "delayedFrom": "00:15:00",
+          "delayedTo": "00:30:00",
+          "num": 7,
+          "percentage": 0.3333
+        },
+        {
+          "delayedFrom": "00:30:00",
+          "delayedTo": "01:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "01:00:00",
+          "delayedTo": "02:00:00",
+          "num": 4,
+          "percentage": 0.1905
+        },
+        {
+          "delayedFrom": "02:00:00",
+          "num": 2,
+          "percentage": 0.0952
+        }
+      ],
+      "fromUtc": "2025-11-11 18:56",
+      "toUtc": "2026-02-09 18:56"
+    },
+    {
+      "airportIcao": "KEWR",
+      "class": "FlightAndHour",
+      "scheduledHourUtc": 19,
+      "medianDelay": "00:01:00",
+      "delayPercentiles": [
+        {
+          "percentile": 5,
+          "delay": "00:00:00"
+        },
+        {
+          "percentile": 10,
+          "delay": "00:00:00"
+        },
+        {
+          "percentile": 15,
+          "delay": "00:00:00"
+        },
+        {
+          "percentile": 20,
+          "delay": "00:00:00"
+        },
+        {
+          "percentile": 25,
+          "delay": "00:00:00"
+        },
+        {
+          "percentile": 30,
+          "delay": "00:00:00"
+        },
+        {
+          "percentile": 35,
+          "delay": "00:00:00"
+        },
+        {
+          "percentile": 40,
+          "delay": "00:00:00"
+        },
+        {
+          "percentile": 45,
+          "delay": "00:00:00"
+        },
+        {
+          "percentile": 50,
+          "delay": "00:01:00"
+        },
+        {
+          "percentile": 55,
+          "delay": "00:01:00"
+        },
+        {
+          "percentile": 60,
+          "delay": "00:02:00"
+        },
+        {
+          "percentile": 65,
+          "delay": "00:02:00"
+        },
+        {
+          "percentile": 70,
+          "delay": "00:05:00"
+        },
+        {
+          "percentile": 75,
+          "delay": "00:09:00"
+        },
+        {
+          "percentile": 80,
+          "delay": "00:12:00"
+        },
+        {
+          "percentile": 85,
+          "delay": "00:18:00"
+        },
+        {
+          "percentile": 90,
+          "delay": "00:31:00"
+        },
+        {
+          "percentile": 95,
+          "delay": "00:42:00"
+        }
+      ],
+      "numConsideredFlights": 7,
+      "numFlightsDelayedBrackets": [
+        {
+          "delayedTo": "-02:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-02:00:00",
+          "delayedTo": "-01:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-01:00:00",
+          "delayedTo": "-00:30:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-00:30:00",
+          "delayedTo": "-00:15:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-00:15:00",
+          "delayedTo": "00:15:00",
+          "num": 6,
+          "percentage": 0.8571
+        },
+        {
+          "delayedFrom": "00:15:00",
+          "delayedTo": "00:30:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "00:30:00",
+          "delayedTo": "01:00:00",
+          "num": 1,
+          "percentage": 0.1429
+        },
+        {
+          "delayedFrom": "01:00:00",
+          "delayedTo": "02:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "02:00:00",
+          "num": 0,
+          "percentage": 0
+        }
+      ],
+      "fromUtc": "2026-08-02 19:40",
+      "toUtc": "2026-10-31 19:40"
+    },
+    {
+      "airportIcao": "KEWR",
+      "class": "FlightAndHour",
+      "scheduledHourUtc": 20,
+      "medianDelay": "00:12:00",
+      "delayPercentiles": [
+        {
+          "percentile": 5,
+          "delay": "00:01:00"
+        },
+        {
+          "percentile": 10,
+          "delay": "00:01:00"
+        },
+        {
+          "percentile": 15,
+          "delay": "00:03:00"
+        },
+        {
+          "percentile": 20,
+          "delay": "00:05:00"
+        },
+        {
+          "percentile": 25,
+          "delay": "00:06:00"
+        },
+        {
+          "percentile": 30,
+          "delay": "00:08:00"
+        },
+        {
+          "percentile": 35,
+          "delay": "00:10:00"
+        },
+        {
+          "percentile": 40,
+          "delay": "00:11:00"
+        },
+        {
+          "percentile": 45,
+          "delay": "00:12:00"
+        },
+        {
+          "percentile": 50,
+          "delay": "00:12:00"
+        },
+        {
+          "percentile": 55,
+          "delay": "00:13:00"
+        },
+        {
+          "percentile": 60,
+          "delay": "00:15:00"
+        },
+        {
+          "percentile": 65,
+          "delay": "00:19:00"
+        },
+        {
+          "percentile": 70,
+          "delay": "00:20:00"
+        },
+        {
+          "percentile": 75,
+          "delay": "00:30:00"
+        },
+        {
+          "percentile": 80,
+          "delay": "01:01:00"
+        },
+        {
+          "percentile": 85,
+          "delay": "01:07:00"
+        },
+        {
+          "percentile": 90,
+          "delay": "01:16:00"
+        },
+        {
+          "percentile": 95,
+          "delay": "01:30:00"
+        }
+      ],
+      "numConsideredFlights": 24,
+      "numFlightsDelayedBrackets": [
+        {
+          "delayedTo": "-02:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-02:00:00",
+          "delayedTo": "-01:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-01:00:00",
+          "delayedTo": "-00:30:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-00:30:00",
+          "delayedTo": "-00:15:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-00:15:00",
+          "delayedTo": "00:15:00",
+          "num": 14,
+          "percentage": 0.5833
+        },
+        {
+          "delayedFrom": "00:15:00",
+          "delayedTo": "00:30:00",
+          "num": 4,
+          "percentage": 0.1667
+        },
+        {
+          "delayedFrom": "00:30:00",
+          "delayedTo": "01:00:00",
+          "num": 1,
+          "percentage": 0.0417
+        },
+        {
+          "delayedFrom": "01:00:00",
+          "delayedTo": "02:00:00",
+          "num": 4,
+          "percentage": 0.1667
+        },
+        {
+          "delayedFrom": "02:00:00",
+          "num": 1,
+          "percentage": 0.0417
+        }
+      ],
+      "fromUtc": "2026-08-30 20:40",
+      "toUtc": "2026-11-28 20:40"
+    },
+    {
+      "airportIcao": "KHSV",
+      "class": "FlightAndHour",
+      "scheduledHourUtc": 12,
+      "medianDelay": "00:14:00",
+      "delayPercentiles": [
+        {
+          "percentile": 5,
+          "delay": "00:02:00"
+        },
+        {
+          "percentile": 10,
+          "delay": "00:04:00"
+        },
+        {
+          "percentile": 15,
+          "delay": "00:05:00"
+        },
+        {
+          "percentile": 20,
+          "delay": "00:08:00"
+        },
+        {
+          "percentile": 25,
+          "delay": "00:08:00"
+        },
+        {
+          "percentile": 30,
+          "delay": "00:09:00"
+        },
+        {
+          "percentile": 35,
+          "delay": "00:10:00"
+        },
+        {
+          "percentile": 40,
+          "delay": "00:10:00"
+        },
+        {
+          "percentile": 45,
+          "delay": "00:12:00"
+        },
+        {
+          "percentile": 50,
+          "delay": "00:14:00"
+        },
+        {
+          "percentile": 55,
+          "delay": "00:15:00"
+        },
+        {
+          "percentile": 60,
+          "delay": "00:16:00"
+        },
+        {
+          "percentile": 65,
+          "delay": "00:17:00"
+        },
+        {
+          "percentile": 70,
+          "delay": "00:19:00"
+        },
+        {
+          "percentile": 75,
+          "delay": "00:23:00"
+        },
+        {
+          "percentile": 80,
+          "delay": "00:48:00"
+        },
+        {
+          "percentile": 85,
+          "delay": "01:53:00"
+        },
+        {
+          "percentile": 90,
+          "delay": "02:21:00"
+        },
+        {
+          "percentile": 95,
+          "delay": "03:49:00"
+        }
+      ],
+      "numConsideredFlights": 72,
+      "numFlightsDelayedBrackets": [
+        {
+          "delayedTo": "-02:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-02:00:00",
+          "delayedTo": "-01:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-01:00:00",
+          "delayedTo": "-00:30:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-00:30:00",
+          "delayedTo": "-00:15:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-00:15:00",
+          "delayedTo": "00:15:00",
+          "num": 41,
+          "percentage": 0.5694
+        },
+        {
+          "delayedFrom": "00:15:00",
+          "delayedTo": "00:30:00",
+          "num": 16,
+          "percentage": 0.2222
+        },
+        {
+          "delayedFrom": "00:30:00",
+          "delayedTo": "01:00:00",
+          "num": 1,
+          "percentage": 0.0139
+        },
+        {
+          "delayedFrom": "01:00:00",
+          "delayedTo": "02:00:00",
+          "num": 4,
+          "percentage": 0.0556
+        },
+        {
+          "delayedFrom": "02:00:00",
+          "num": 10,
+          "percentage": 0.1389
+        }
+      ],
+      "fromUtc": "2026-07-26 12:25",
+      "toUtc": "2026-10-24 12:25"
+    },
+    {
+      "airportIcao": "KIAD",
+      "class": "FlightAndHour",
+      "scheduledHourUtc": 2,
+      "medianDelay": "00:21:00",
+      "delayPercentiles": [
+        {
+          "percentile": 5,
+          "delay": "00:03:00"
+        },
+        {
+          "percentile": 10,
+          "delay": "00:07:00"
+        },
+        {
+          "percentile": 15,
+          "delay": "00:11:00"
+        },
+        {
+          "percentile": 20,
+          "delay": "00:12:00"
+        },
+        {
+          "percentile": 25,
+          "delay": "00:14:00"
+        },
+        {
+          "percentile": 30,
+          "delay": "00:15:00"
+        },
+        {
+          "percentile": 35,
+          "delay": "00:16:00"
+        },
+        {
+          "percentile": 40,
+          "delay": "00:18:00"
+        },
+        {
+          "percentile": 45,
+          "delay": "00:19:00"
+        },
+        {
+          "percentile": 50,
+          "delay": "00:21:00"
+        },
+        {
+          "percentile": 55,
+          "delay": "00:22:00"
+        },
+        {
+          "percentile": 60,
+          "delay": "00:24:00"
+        },
+        {
+          "percentile": 65,
+          "delay": "00:27:00"
+        },
+        {
+          "percentile": 70,
+          "delay": "00:28:00"
+        },
+        {
+          "percentile": 75,
+          "delay": "00:39:00"
+        },
+        {
+          "percentile": 80,
+          "delay": "00:54:00"
+        },
+        {
+          "percentile": 85,
+          "delay": "01:07:00"
+        },
+        {
+          "percentile": 90,
+          "delay": "01:53:00"
+        },
+        {
+          "percentile": 95,
+          "delay": "02:05:00"
+        }
+      ],
+      "numConsideredFlights": 23,
+      "numFlightsDelayedBrackets": [
+        {
+          "delayedTo": "-02:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-02:00:00",
+          "delayedTo": "-01:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-01:00:00",
+          "delayedTo": "-00:30:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-00:30:00",
+          "delayedTo": "-00:15:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-00:15:00",
+          "delayedTo": "00:15:00",
+          "num": 7,
+          "percentage": 0.3043
+        },
+        {
+          "delayedFrom": "00:15:00",
+          "delayedTo": "00:30:00",
+          "num": 10,
+          "percentage": 0.4348
+        },
+        {
+          "delayedFrom": "00:30:00",
+          "delayedTo": "01:00:00",
+          "num": 2,
+          "percentage": 0.087
+        },
+        {
+          "delayedFrom": "01:00:00",
+          "delayedTo": "02:00:00",
+          "num": 1,
+          "percentage": 0.0435
+        },
+        {
+          "delayedFrom": "02:00:00",
+          "num": 3,
+          "percentage": 0.1304
+        }
+      ],
+      "fromUtc": "2026-03-26 02:26",
+      "toUtc": "2026-06-24 02:26"
+    },
+    {
+      "airportIcao": "KIAD",
+      "class": "FlightAndHour",
+      "scheduledHourUtc": 12,
+      "medianDelay": "00:16:00",
+      "delayPercentiles": [
+        {
+          "percentile": 5,
+          "delay": "00:06:00"
+        },
+        {
+          "percentile": 10,
+          "delay": "00:09:00"
+        },
+        {
+          "percentile": 15,
+          "delay": "00:10:00"
+        },
+        {
+          "percentile": 20,
+          "delay": "00:11:00"
+        },
+        {
+          "percentile": 25,
+          "delay": "00:12:00"
+        },
+        {
+          "percentile": 30,
+          "delay": "00:13:00"
+        },
+        {
+          "percentile": 35,
+          "delay": "00:13:00"
+        },
+        {
+          "percentile": 40,
+          "delay": "00:14:00"
+        },
+        {
+          "percentile": 45,
+          "delay": "00:16:00"
+        },
+        {
+          "percentile": 50,
+          "delay": "00:16:00"
+        },
+        {
+          "percentile": 55,
+          "delay": "00:18:00"
+        },
+        {
+          "percentile": 60,
+          "delay": "00:19:00"
+        },
+        {
+          "percentile": 65,
+          "delay": "00:20:00"
+        },
+        {
+          "percentile": 70,
+          "delay": "00:22:00"
+        },
+        {
+          "percentile": 75,
+          "delay": "00:24:00"
+        },
+        {
+          "percentile": 80,
+          "delay": "00:26:00"
+        },
+        {
+          "percentile": 85,
+          "delay": "00:33:00"
+        },
+        {
+          "percentile": 90,
+          "delay": "00:37:00"
+        },
+        {
+          "percentile": 95,
+          "delay": "02:48:00"
+        }
+      ],
+      "numConsideredFlights": 47,
+      "numFlightsDelayedBrackets": [
+        {
+          "delayedTo": "-02:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-02:00:00",
+          "delayedTo": "-01:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-01:00:00",
+          "delayedTo": "-00:30:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-00:30:00",
+          "delayedTo": "-00:15:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-00:15:00",
+          "delayedTo": "00:15:00",
+          "num": 20,
+          "percentage": 0.4255
+        },
+        {
+          "delayedFrom": "00:15:00",
+          "delayedTo": "00:30:00",
+          "num": 19,
+          "percentage": 0.4043
+        },
+        {
+          "delayedFrom": "00:30:00",
+          "delayedTo": "01:00:00",
+          "num": 5,
+          "percentage": 0.1064
+        },
+        {
+          "delayedFrom": "01:00:00",
+          "delayedTo": "02:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "02:00:00",
+          "num": 3,
+          "percentage": 0.0638
+        }
+      ],
+      "fromUtc": "2026-02-19 12:25",
+      "toUtc": "2026-05-20 12:25"
+    },
+    {
+      "airportIcao": "KORD",
+      "class": "FlightAndHour",
+      "scheduledHourUtc": 12,
+      "medianDelay": "00:19:00",
+      "delayPercentiles": [
+        {
+          "percentile": 5,
+          "delay": "00:08:00"
+        },
+        {
+          "percentile": 10,
+          "delay": "00:11:00"
+        },
+        {
+          "percentile": 15,
+          "delay": "00:11:00"
+        },
+        {
+          "percentile": 20,
+          "delay": "00:11:00"
+        },
+        {
+          "percentile": 25,
+          "delay": "00:13:00"
+        },
+        {
+          "percentile": 30,
+          "delay": "00:16:00"
+        },
+        {
+          "percentile": 35,
+          "delay": "00:17:00"
+        },
+        {
+          "percentile": 40,
+          "delay": "00:18:00"
+        },
+        {
+          "percentile": 45,
+          "delay": "00:18:00"
+        },
+        {
+          "percentile": 50,
+          "delay": "00:19:00"
+        },
+        {
+          "percentile": 55,
+          "delay": "00:22:00"
+        },
+        {
+          "percentile": 60,
+          "delay": "00:25:00"
+        },
+        {
+          "percentile": 65,
+          "delay": "00:31:00"
+        },
+        {
+          "percentile": 70,
+          "delay": "00:37:00"
+        },
+        {
+          "percentile": 75,
+          "delay": "00:42:00"
+        },
+        {
+          "percentile": 80,
+          "delay": "00:47:00"
+        },
+        {
+          "percentile": 85,
+          "delay": "00:57:00"
+        },
+        {
+          "percentile": 90,
+          "delay": "01:07:00"
+        },
+        {
+          "percentile": 95,
+          "delay": "01:20:00"
+        }
+      ],
+      "numConsideredFlights": 11,
+      "numFlightsDelayedBrackets": [
+        {
+          "delayedTo": "-02:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-02:00:00",
+          "delayedTo": "-01:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-01:00:00",
+          "delayedTo": "-00:30:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-00:30:00",
+          "delayedTo": "-00:15:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-00:15:00",
+          "delayedTo": "00:15:00",
+          "num": 3,
+          "percentage": 0.2727
+        },
+        {
+          "delayedFrom": "00:15:00",
+          "delayedTo": "00:30:00",
+          "num": 4,
+          "percentage": 0.3636
+        },
+        {
+          "delayedFrom": "00:30:00",
+          "delayedTo": "01:00:00",
+          "num": 2,
+          "percentage": 0.1818
+        },
+        {
+          "delayedFrom": "01:00:00",
+          "delayedTo": "02:00:00",
+          "num": 2,
+          "percentage": 0.1818
+        },
+        {
+          "delayedFrom": "02:00:00",
+          "num": 0,
+          "percentage": 0
+        }
+      ],
+      "fromUtc": "2026-03-02 12:00",
+      "toUtc": "2026-05-31 12:00"
+    },
+    {
+      "airportIcao": "KORD",
+      "class": "FlightAndHour",
+      "scheduledHourUtc": 14,
+      "medianDelay": "00:34:00",
+      "delayPercentiles": [
+        {
+          "percentile": 5,
+          "delay": "00:10:00"
+        },
+        {
+          "percentile": 10,
+          "delay": "00:11:00"
+        },
+        {
+          "percentile": 15,
+          "delay": "00:14:00"
+        },
+        {
+          "percentile": 20,
+          "delay": "00:23:00"
+        },
+        {
+          "percentile": 25,
+          "delay": "00:27:00"
+        },
+        {
+          "percentile": 30,
+          "delay": "00:29:00"
+        },
+        {
+          "percentile": 35,
+          "delay": "00:30:00"
+        },
+        {
+          "percentile": 40,
+          "delay": "00:31:00"
+        },
+        {
+          "percentile": 45,
+          "delay": "00:32:00"
+        },
+        {
+          "percentile": 50,
+          "delay": "00:34:00"
+        },
+        {
+          "percentile": 55,
+          "delay": "00:36:00"
+        },
+        {
+          "percentile": 60,
+          "delay": "00:37:00"
+        },
+        {
+          "percentile": 65,
+          "delay": "00:38:00"
+        },
+        {
+          "percentile": 70,
+          "delay": "00:40:00"
+        },
+        {
+          "percentile": 75,
+          "delay": "00:41:00"
+        },
+        {
+          "percentile": 80,
+          "delay": "00:49:00"
+        },
+        {
+          "percentile": 85,
+          "delay": "01:20:00"
+        },
+        {
+          "percentile": 90,
+          "delay": "02:17:00"
+        },
+        {
+          "percentile": 95,
+          "delay": "03:13:00"
+        }
+      ],
+      "numConsideredFlights": 15,
+      "numFlightsDelayedBrackets": [
+        {
+          "delayedTo": "-02:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-02:00:00",
+          "delayedTo": "-01:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-01:00:00",
+          "delayedTo": "-00:30:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-00:30:00",
+          "delayedTo": "-00:15:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-00:15:00",
+          "delayedTo": "00:15:00",
+          "num": 3,
+          "percentage": 0.2
+        },
+        {
+          "delayedFrom": "00:15:00",
+          "delayedTo": "00:30:00",
+          "num": 2,
+          "percentage": 0.1333
+        },
+        {
+          "delayedFrom": "00:30:00",
+          "delayedTo": "01:00:00",
+          "num": 7,
+          "percentage": 0.4667
+        },
+        {
+          "delayedFrom": "01:00:00",
+          "delayedTo": "02:00:00",
+          "num": 1,
+          "percentage": 0.0667
+        },
+        {
+          "delayedFrom": "02:00:00",
+          "num": 2,
+          "percentage": 0.1333
+        }
+      ],
+      "fromUtc": "2025-09-18 14:50",
+      "toUtc": "2025-12-17 14:50"
+    },
+    {
+      "airportIcao": "KORD",
+      "class": "FlightAndHour",
+      "scheduledHourUtc": 17,
+      "medianDelay": "00:24:00",
+      "delayPercentiles": [
+        {
+          "percentile": 5,
+          "delay": "00:00:00"
+        },
+        {
+          "percentile": 10,
+          "delay": "00:01:00"
+        },
+        {
+          "percentile": 15,
+          "delay": "00:03:00"
+        },
+        {
+          "percentile": 20,
+          "delay": "00:07:00"
+        },
+        {
+          "percentile": 25,
+          "delay": "00:10:00"
+        },
+        {
+          "percentile": 30,
+          "delay": "00:13:00"
+        },
+        {
+          "percentile": 35,
+          "delay": "00:16:00"
+        },
+        {
+          "percentile": 40,
+          "delay": "00:19:00"
+        },
+        {
+          "percentile": 45,
+          "delay": "00:21:00"
+        },
+        {
+          "percentile": 50,
+          "delay": "00:24:00"
+        },
+        {
+          "percentile": 55,
+          "delay": "00:28:00"
+        },
+        {
+          "percentile": 60,
+          "delay": "00:36:00"
+        },
+        {
+          "percentile": 65,
+          "delay": "00:54:00"
+        },
+        {
+          "percentile": 70,
+          "delay": "01:01:00"
+        },
+        {
+          "percentile": 75,
+          "delay": "01:03:00"
+        },
+        {
+          "percentile": 80,
+          "delay": "01:12:00"
+        },
+        {
+          "percentile": 85,
+          "delay": "01:57:00"
+        },
+        {
+          "percentile": 90,
+          "delay": "03:53:00"
+        },
+        {
+          "percentile": 95,
+          "delay": "04:48:00"
+        }
+      ],
+      "numConsideredFlights": 13,
+      "numFlightsDelayedBrackets": [
+        {
+          "delayedTo": "-02:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-02:00:00",
+          "delayedTo": "-01:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-01:00:00",
+          "delayedTo": "-00:30:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-00:30:00",
+          "delayedTo": "-00:15:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-00:15:00",
+          "delayedTo": "00:15:00",
+          "num": 4,
+          "percentage": 0.3077
+        },
+        {
+          "delayedFrom": "00:15:00",
+          "delayedTo": "00:30:00",
+          "num": 3,
+          "percentage": 0.2308
+        },
+        {
+          "delayedFrom": "00:30:00",
+          "delayedTo": "01:00:00",
+          "num": 2,
+          "percentage": 0.1538
+        },
+        {
+          "delayedFrom": "01:00:00",
+          "delayedTo": "02:00:00",
+          "num": 2,
+          "percentage": 0.1538
+        },
+        {
+          "delayedFrom": "02:00:00",
+          "num": 2,
+          "percentage": 0.1538
+        }
+      ],
+      "fromUtc": "2026-06-25 17:50",
+      "toUtc": "2026-09-23 17:50"
+    },
+    {
+      "airportIcao": "KPWM",
+      "class": "FlightAndHour",
+      "scheduledHourUtc": 0,
+      "medianDelay": "00:19:00",
+      "delayPercentiles": [
+        {
+          "percentile": 5,
+          "delay": "00:02:00"
+        },
+        {
+          "percentile": 10,
+          "delay": "00:04:00"
+        },
+        {
+          "percentile": 15,
+          "delay": "00:05:00"
+        },
+        {
+          "percentile": 20,
+          "delay": "00:07:00"
+        },
+        {
+          "percentile": 25,
+          "delay": "00:08:00"
+        },
+        {
+          "percentile": 30,
+          "delay": "00:09:00"
+        },
+        {
+          "percentile": 35,
+          "delay": "00:10:00"
+        },
+        {
+          "percentile": 40,
+          "delay": "00:11:00"
+        },
+        {
+          "percentile": 45,
+          "delay": "00:15:00"
+        },
+        {
+          "percentile": 50,
+          "delay": "00:19:00"
+        },
+        {
+          "percentile": 55,
+          "delay": "00:23:00"
+        },
+        {
+          "percentile": 60,
+          "delay": "00:27:00"
+        },
+        {
+          "percentile": 65,
+          "delay": "00:31:00"
+        },
+        {
+          "percentile": 70,
+          "delay": "00:36:00"
+        },
+        {
+          "percentile": 75,
+          "delay": "00:40:00"
+        },
+        {
+          "percentile": 80,
+          "delay": "00:45:00"
+        },
+        {
+          "percentile": 85,
+          "delay": "00:59:00"
+        },
+        {
+          "percentile": 90,
+          "delay": "01:13:00"
+        },
+        {
+          "percentile": 95,
+          "delay": "01:27:00"
+        }
+      ],
+      "numConsideredFlights": 6,
+      "numFlightsDelayedBrackets": [
+        {
+          "delayedTo": "-02:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-02:00:00",
+          "delayedTo": "-01:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-01:00:00",
+          "delayedTo": "-00:30:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-00:30:00",
+          "delayedTo": "-00:15:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-00:15:00",
+          "delayedTo": "00:15:00",
+          "num": 3,
+          "percentage": 0.5
+        },
+        {
+          "delayedFrom": "00:15:00",
+          "delayedTo": "00:30:00",
+          "num": 1,
+          "percentage": 0.1667
+        },
+        {
+          "delayedFrom": "00:30:00",
+          "delayedTo": "01:00:00",
+          "num": 1,
+          "percentage": 0.1667
+        },
+        {
+          "delayedFrom": "01:00:00",
+          "delayedTo": "02:00:00",
+          "num": 1,
+          "percentage": 0.1667
+        },
+        {
+          "delayedFrom": "02:00:00",
+          "num": 0,
+          "percentage": 0
+        }
+      ],
+      "fromUtc": "2025-10-07 00:01",
+      "toUtc": "2026-01-05 00:01"
+    },
+    {
+      "airportIcao": "KPWM",
+      "class": "FlightAndHour",
+      "scheduledHourUtc": 23,
+      "medianDelay": "00:19:00",
+      "delayPercentiles": [
+        {
+          "percentile": 5,
+          "delay": "00:02:00"
+        },
+        {
+          "percentile": 10,
+          "delay": "00:04:00"
+        },
+        {
+          "percentile": 15,
+          "delay": "00:05:00"
+        },
+        {
+          "percentile": 20,
+          "delay": "00:05:00"
+        },
+        {
+          "percentile": 25,
+          "delay": "00:06:00"
+        },
+        {
+          "percentile": 30,
+          "delay": "00:07:00"
+        },
+        {
+          "percentile": 35,
+          "delay": "00:08:00"
+        },
+        {
+          "percentile": 40,
+          "delay": "00:09:00"
+        },
+        {
+          "percentile": 45,
+          "delay": "00:11:00"
+        },
+        {
+          "percentile": 50,
+          "delay": "00:19:00"
+        },
+        {
+          "percentile": 55,
+          "delay": "00:26:00"
+        },
+        {
+          "percentile": 60,
+          "delay": "00:30:00"
+        },
+        {
+          "percentile": 65,
+          "delay": "00:34:00"
+        },
+        {
+          "percentile": 70,
+          "delay": "00:54:00"
+        },
+        {
+          "percentile": 75,
+          "delay": "01:22:00"
+        },
+        {
+          "percentile": 80,
+          "delay": "01:47:00"
+        },
+        {
+          "percentile": 85,
+          "delay": "02:09:00"
+        },
+        {
+          "percentile": 90,
+          "delay": "02:30:00"
+        },
+        {
+          "percentile": 95,
+          "delay": "02:49:00"
+        }
+      ],
+      "numConsideredFlights": 10,
+      "numFlightsDelayedBrackets": [
+        {
+          "delayedTo": "-02:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-02:00:00",
+          "delayedTo": "-01:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-01:00:00",
+          "delayedTo": "-00:30:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-00:30:00",
+          "delayedTo": "-00:15:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-00:15:00",
+          "delayedTo": "00:15:00",
+          "num": 5,
+          "percentage": 0.5
+        },
+        {
+          "delayedFrom": "00:15:00",
+          "delayedTo": "00:30:00",
+          "num": 1,
+          "percentage": 0.1
+        },
+        {
+          "delayedFrom": "00:30:00",
+          "delayedTo": "01:00:00",
+          "num": 1,
+          "percentage": 0.1
+        },
+        {
+          "delayedFrom": "01:00:00",
+          "delayedTo": "02:00:00",
+          "num": 1,
+          "percentage": 0.1
+        },
+        {
+          "delayedFrom": "02:00:00",
+          "num": 2,
+          "percentage": 0.2
+        }
+      ],
+      "fromUtc": "2025-10-07 23:46",
+      "toUtc": "2026-01-05 23:46"
+    },
+    {
+      "airportIcao": "KSYR",
+      "class": "FlightAndHour",
+      "scheduledHourUtc": 16,
+      "medianDelay": "00:19:00",
+      "delayPercentiles": [
+        {
+          "percentile": 5,
+          "delay": "00:08:00"
+        },
+        {
+          "percentile": 10,
+          "delay": "00:10:00"
+        },
+        {
+          "percentile": 15,
+          "delay": "00:12:00"
+        },
+        {
+          "percentile": 20,
+          "delay": "00:14:00"
+        },
+        {
+          "percentile": 25,
+          "delay": "00:14:00"
+        },
+        {
+          "percentile": 30,
+          "delay": "00:14:00"
+        },
+        {
+          "percentile": 35,
+          "delay": "00:17:00"
+        },
+        {
+          "percentile": 40,
+          "delay": "00:18:00"
+        },
+        {
+          "percentile": 45,
+          "delay": "00:18:00"
+        },
+        {
+          "percentile": 50,
+          "delay": "00:19:00"
+        },
+        {
+          "percentile": 55,
+          "delay": "00:25:00"
+        },
+        {
+          "percentile": 60,
+          "delay": "00:33:00"
+        },
+        {
+          "percentile": 65,
+          "delay": "00:36:00"
+        },
+        {
+          "percentile": 70,
+          "delay": "00:37:00"
+        },
+        {
+          "percentile": 75,
+          "delay": "00:41:00"
+        },
+        {
+          "percentile": 80,
+          "delay": "00:44:00"
+        },
+        {
+          "percentile": 85,
+          "delay": "00:45:00"
+        },
+        {
+          "percentile": 90,
+          "delay": "00:57:00"
+        },
+        {
+          "percentile": 95,
+          "delay": "02:04:00"
+        }
+      ],
+      "numConsideredFlights": 18,
+      "numFlightsDelayedBrackets": [
+        {
+          "delayedTo": "-02:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-02:00:00",
+          "delayedTo": "-01:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-01:00:00",
+          "delayedTo": "-00:30:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-00:30:00",
+          "delayedTo": "-00:15:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-00:15:00",
+          "delayedTo": "00:15:00",
+          "num": 6,
+          "percentage": 0.3333
+        },
+        {
+          "delayedFrom": "00:15:00",
+          "delayedTo": "00:30:00",
+          "num": 4,
+          "percentage": 0.2222
+        },
+        {
+          "delayedFrom": "00:30:00",
+          "delayedTo": "01:00:00",
+          "num": 6,
+          "percentage": 0.3333
+        },
+        {
+          "delayedFrom": "01:00:00",
+          "delayedTo": "02:00:00",
+          "num": 1,
+          "percentage": 0.0556
+        },
+        {
+          "delayedFrom": "02:00:00",
+          "num": 1,
+          "percentage": 0.0556
+        }
+      ],
+      "fromUtc": "2025-12-27 16:59",
+      "toUtc": "2026-03-27 16:59"
+    },
+    {
+      "airportIcao": "KSYR",
+      "class": "FlightAndHour",
+      "scheduledHourUtc": 17,
+      "medianDelay": "00:28:00",
+      "delayPercentiles": [
+        {
+          "percentile": 5,
+          "delay": "00:14:00"
+        },
+        {
+          "percentile": 10,
+          "delay": "00:17:00"
+        },
+        {
+          "percentile": 15,
+          "delay": "00:20:00"
+        },
+        {
+          "percentile": 20,
+          "delay": "00:23:00"
+        },
+        {
+          "percentile": 25,
+          "delay": "00:26:00"
+        },
+        {
+          "percentile": 30,
+          "delay": "00:26:00"
+        },
+        {
+          "percentile": 35,
+          "delay": "00:26:00"
+        },
+        {
+          "percentile": 40,
+          "delay": "00:27:00"
+        },
+        {
+          "percentile": 45,
+          "delay": "00:27:00"
+        },
+        {
+          "percentile": 50,
+          "delay": "00:28:00"
+        },
+        {
+          "percentile": 55,
+          "delay": "00:35:00"
+        },
+        {
+          "percentile": 60,
+          "delay": "00:42:00"
+        },
+        {
+          "percentile": 65,
+          "delay": "00:49:00"
+        },
+        {
+          "percentile": 70,
+          "delay": "00:56:00"
+        },
+        {
+          "percentile": 75,
+          "delay": "01:04:00"
+        },
+        {
+          "percentile": 80,
+          "delay": "01:04:00"
+        },
+        {
+          "percentile": 85,
+          "delay": "01:05:00"
+        },
+        {
+          "percentile": 90,
+          "delay": "01:05:00"
+        },
+        {
+          "percentile": 95,
+          "delay": "01:06:00"
+        }
+      ],
+      "numConsideredFlights": 5,
+      "numFlightsDelayedBrackets": [
+        {
+          "delayedTo": "-02:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-02:00:00",
+          "delayedTo": "-01:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-01:00:00",
+          "delayedTo": "-00:30:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-00:30:00",
+          "delayedTo": "-00:15:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-00:15:00",
+          "delayedTo": "00:15:00",
+          "num": 1,
+          "percentage": 0.2
+        },
+        {
+          "delayedFrom": "00:15:00",
+          "delayedTo": "00:30:00",
+          "num": 2,
+          "percentage": 0.4
+        },
+        {
+          "delayedFrom": "00:30:00",
+          "delayedTo": "01:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "01:00:00",
+          "delayedTo": "02:00:00",
+          "num": 2,
+          "percentage": 0.4
+        },
+        {
+          "delayedFrom": "02:00:00",
+          "num": 0,
+          "percentage": 0
+        }
+      ],
+      "fromUtc": "2025-12-28 17:00",
+      "toUtc": "2026-03-28 17:00"
+    },
+    {
+      "airportIcao": "KTVC",
+      "class": "FlightAndHour",
+      "scheduledHourUtc": 10,
+      "medianDelay": "00:06:00",
+      "delayPercentiles": [
+        {
+          "percentile": 5,
+          "delay": "00:04:00"
+        },
+        {
+          "percentile": 10,
+          "delay": "00:04:00"
+        },
+        {
+          "percentile": 15,
+          "delay": "00:04:00"
+        },
+        {
+          "percentile": 20,
+          "delay": "00:05:00"
+        },
+        {
+          "percentile": 25,
+          "delay": "00:05:00"
+        },
+        {
+          "percentile": 30,
+          "delay": "00:05:00"
+        },
+        {
+          "percentile": 35,
+          "delay": "00:05:00"
+        },
+        {
+          "percentile": 40,
+          "delay": "00:05:00"
+        },
+        {
+          "percentile": 45,
+          "delay": "00:05:00"
+        },
+        {
+          "percentile": 50,
+          "delay": "00:06:00"
+        },
+        {
+          "percentile": 55,
+          "delay": "00:07:00"
+        },
+        {
+          "percentile": 60,
+          "delay": "00:08:00"
+        },
+        {
+          "percentile": 65,
+          "delay": "00:09:00"
+        },
+        {
+          "percentile": 70,
+          "delay": "00:11:00"
+        },
+        {
+          "percentile": 75,
+          "delay": "00:12:00"
+        },
+        {
+          "percentile": 80,
+          "delay": "00:14:00"
+        },
+        {
+          "percentile": 85,
+          "delay": "00:14:00"
+        },
+        {
+          "percentile": 90,
+          "delay": "00:14:00"
+        },
+        {
+          "percentile": 95,
+          "delay": "00:14:00"
+        }
+      ],
+      "numConsideredFlights": 6,
+      "numFlightsDelayedBrackets": [
+        {
+          "delayedTo": "-02:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-02:00:00",
+          "delayedTo": "-01:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-01:00:00",
+          "delayedTo": "-00:30:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-00:30:00",
+          "delayedTo": "-00:15:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-00:15:00",
+          "delayedTo": "00:15:00",
+          "num": 6,
+          "percentage": 1
+        },
+        {
+          "delayedFrom": "00:15:00",
+          "delayedTo": "00:30:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "00:30:00",
+          "delayedTo": "01:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "01:00:00",
+          "delayedTo": "02:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "02:00:00",
+          "num": 0,
+          "percentage": 0
+        }
+      ],
+      "fromUtc": "2026-04-02 10:00",
+      "toUtc": "2026-07-01 10:00"
+    }
+  ],
+  "destinations": [
+    {
+      "airportIcao": "KAVL",
+      "class": "FlightAndHour",
+      "scheduledHourUtc": 16,
+      "medianDelay": "-00:08:00",
+      "delayPercentiles": [
+        {
+          "percentile": 5,
+          "delay": "-00:28:00"
+        },
+        {
+          "percentile": 10,
+          "delay": "-00:24:00"
+        },
+        {
+          "percentile": 15,
+          "delay": "-00:19:00"
+        },
+        {
+          "percentile": 20,
+          "delay": "-00:13:00"
+        },
+        {
+          "percentile": 25,
+          "delay": "-00:12:00"
+        },
+        {
+          "percentile": 30,
+          "delay": "-00:11:00"
+        },
+        {
+          "percentile": 35,
+          "delay": "-00:10:00"
+        },
+        {
+          "percentile": 40,
+          "delay": "-00:10:00"
+        },
+        {
+          "percentile": 45,
+          "delay": "-00:09:00"
+        },
+        {
+          "percentile": 50,
+          "delay": "-00:08:00"
+        },
+        {
+          "percentile": 55,
+          "delay": "-00:06:00"
+        },
+        {
+          "percentile": 60,
+          "delay": "-00:06:00"
+        },
+        {
+          "percentile": 65,
+          "delay": "00:00:00"
+        },
+        {
+          "percentile": 70,
+          "delay": "00:06:00"
+        },
+        {
+          "percentile": 75,
+          "delay": "00:18:00"
+        },
+        {
+          "percentile": 80,
+          "delay": "00:47:00"
+        },
+        {
+          "percentile": 85,
+          "delay": "00:57:00"
+        },
+        {
+          "percentile": 90,
+          "delay": "01:35:00"
+        },
+        {
+          "percentile": 95,
+          "delay": "02:28:00"
+        }
+      ],
+      "numConsideredFlights": 16,
+      "numFlightsDelayedBrackets": [
+        {
+          "delayedTo": "-02:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-02:00:00",
+          "delayedTo": "-01:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-01:00:00",
+          "delayedTo": "-00:30:00",
+          "num": 1,
+          "percentage": 0.0625
+        },
+        {
+          "delayedFrom": "-00:30:00",
+          "delayedTo": "-00:15:00",
+          "num": 2,
+          "percentage": 0.125
+        },
+        {
+          "delayedFrom": "-00:15:00",
+          "delayedTo": "00:15:00",
+          "num": 9,
+          "percentage": 0.5625
+        },
+        {
+          "delayedFrom": "00:15:00",
+          "delayedTo": "00:30:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "00:30:00",
+          "delayedTo": "01:00:00",
+          "num": 1,
+          "percentage": 0.0625
+        },
+        {
+          "delayedFrom": "01:00:00",
+          "delayedTo": "02:00:00",
+          "num": 1,
+          "percentage": 0.0625
+        },
+        {
+          "delayedFrom": "02:00:00",
+          "num": 2,
+          "percentage": 0.125
+        }
+      ],
+      "fromUtc": "2025-09-18 16:44",
+      "toUtc": "2025-12-17 16:44"
+    },
+    {
+      "airportIcao": "KBUF",
+      "class": "FlightAndHour",
+      "scheduledHourUtc": 3,
+      "medianDelay": "-00:22:00",
+      "delayPercentiles": [
+        {
+          "percentile": 5,
+          "delay": "-00:31:00"
+        },
+        {
+          "percentile": 10,
+          "delay": "-00:28:00"
+        },
+        {
+          "percentile": 15,
+          "delay": "-00:27:00"
+        },
+        {
+          "percentile": 20,
+          "delay": "-00:26:00"
+        },
+        {
+          "percentile": 25,
+          "delay": "-00:25:00"
+        },
+        {
+          "percentile": 30,
+          "delay": "-00:25:00"
+        },
+        {
+          "percentile": 35,
+          "delay": "-00:24:00"
+        },
+        {
+          "percentile": 40,
+          "delay": "-00:24:00"
+        },
+        {
+          "percentile": 45,
+          "delay": "-00:24:00"
+        },
+        {
+          "percentile": 50,
+          "delay": "-00:22:00"
+        },
+        {
+          "percentile": 55,
+          "delay": "-00:18:00"
+        },
+        {
+          "percentile": 60,
+          "delay": "-00:17:00"
+        },
+        {
+          "percentile": 65,
+          "delay": "-00:15:00"
+        },
+        {
+          "percentile": 70,
+          "delay": "-00:12:00"
+        },
+        {
+          "percentile": 75,
+          "delay": "00:00:00"
+        },
+        {
+          "percentile": 80,
+          "delay": "00:11:00"
+        },
+        {
+          "percentile": 85,
+          "delay": "00:22:00"
+        },
+        {
+          "percentile": 90,
+          "delay": "01:08:00"
+        },
+        {
+          "percentile": 95,
+          "delay": "01:25:00"
+        }
+      ],
+      "numConsideredFlights": 23,
+      "numFlightsDelayedBrackets": [
+        {
+          "delayedTo": "-02:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-02:00:00",
+          "delayedTo": "-01:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-01:00:00",
+          "delayedTo": "-00:30:00",
+          "num": 2,
+          "percentage": 0.087
+        },
+        {
+          "delayedFrom": "-00:30:00",
+          "delayedTo": "-00:15:00",
+          "num": 13,
+          "percentage": 0.5652
+        },
+        {
+          "delayedFrom": "-00:15:00",
+          "delayedTo": "00:15:00",
+          "num": 4,
+          "percentage": 0.1739
+        },
+        {
+          "delayedFrom": "00:15:00",
+          "delayedTo": "00:30:00",
+          "num": 1,
+          "percentage": 0.0435
+        },
+        {
+          "delayedFrom": "00:30:00",
+          "delayedTo": "01:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "01:00:00",
+          "delayedTo": "02:00:00",
+          "num": 3,
+          "percentage": 0.1304
+        },
+        {
+          "delayedFrom": "02:00:00",
+          "num": 0,
+          "percentage": 0
+        }
+      ],
+      "fromUtc": "2026-03-26 03:58",
+      "toUtc": "2026-06-24 03:58"
+    },
+    {
+      "airportIcao": "KBUF",
+      "class": "FlightAndHour",
+      "scheduledHourUtc": 13,
+      "medianDelay": "-00:28:00",
+      "delayPercentiles": [
+        {
+          "percentile": 5,
+          "delay": "-00:36:00"
+        },
+        {
+          "percentile": 10,
+          "delay": "-00:34:00"
+        },
+        {
+          "percentile": 15,
+          "delay": "-00:32:00"
+        },
+        {
+          "percentile": 20,
+          "delay": "-00:30:00"
+        },
+        {
+          "percentile": 25,
+          "delay": "-00:29:00"
+        },
+        {
+          "percentile": 30,
+          "delay": "-00:28:00"
+        },
+        {
+          "percentile": 35,
+          "delay": "-00:28:00"
+        },
+        {
+          "percentile": 40,
+          "delay": "-00:28:00"
+        },
+        {
+          "percentile": 45,
+          "delay": "-00:28:00"
+        },
+        {
+          "percentile": 50,
+          "delay": "-00:28:00"
+        },
+        {
+          "percentile": 55,
+          "delay": "-00:26:00"
+        },
+        {
+          "percentile": 60,
+          "delay": "-00:24:00"
+        },
+        {
+          "percentile": 65,
+          "delay": "-00:22:00"
+        },
+        {
+          "percentile": 70,
+          "delay": "-00:20:00"
+        },
+        {
+          "percentile": 75,
+          "delay": "-00:19:00"
+        },
+        {
+          "percentile": 80,
+          "delay": "-00:16:00"
+        },
+        {
+          "percentile": 85,
+          "delay": "-00:13:00"
+        },
+        {
+          "percentile": 90,
+          "delay": "-00:10:00"
+        },
+        {
+          "percentile": 95,
+          "delay": "-00:07:00"
+        }
+      ],
+      "numConsideredFlights": 5,
+      "numFlightsDelayedBrackets": [
+        {
+          "delayedTo": "-02:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-02:00:00",
+          "delayedTo": "-01:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-01:00:00",
+          "delayedTo": "-00:30:00",
+          "num": 1,
+          "percentage": 0.2
+        },
+        {
+          "delayedFrom": "-00:30:00",
+          "delayedTo": "-00:15:00",
+          "num": 3,
+          "percentage": 0.6
+        },
+        {
+          "delayedFrom": "-00:15:00",
+          "delayedTo": "00:15:00",
+          "num": 1,
+          "percentage": 0.2
+        },
+        {
+          "delayedFrom": "00:15:00",
+          "delayedTo": "00:30:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "00:30:00",
+          "delayedTo": "01:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "01:00:00",
+          "delayedTo": "02:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "02:00:00",
+          "num": 0,
+          "percentage": 0
+        }
+      ],
+      "fromUtc": "2026-02-19 13:53",
+      "toUtc": "2026-05-20 13:53"
+    },
+    {
+      "airportIcao": "KCVG",
+      "class": "FlightAndHour",
+      "scheduledHourUtc": 2,
+      "medianDelay": "00:41:00",
+      "delayPercentiles": [
+        {
+          "percentile": 5,
+          "delay": "-00:22:00"
+        },
+        {
+          "percentile": 10,
+          "delay": "-00:19:00"
+        },
+        {
+          "percentile": 15,
+          "delay": "-00:17:00"
+        },
+        {
+          "percentile": 20,
+          "delay": "-00:17:00"
+        },
+        {
+          "percentile": 25,
+          "delay": "-00:14:00"
+        },
+        {
+          "percentile": 30,
+          "delay": "-00:02:00"
+        },
+        {
+          "percentile": 35,
+          "delay": "00:14:00"
+        },
+        {
+          "percentile": 40,
+          "delay": "00:26:00"
+        },
+        {
+          "percentile": 45,
+          "delay": "00:29:00"
+        },
+        {
+          "percentile": 50,
+          "delay": "00:41:00"
+        },
+        {
+          "percentile": 55,
+          "delay": "00:53:00"
+        },
+        {
+          "percentile": 60,
+          "delay": "00:56:00"
+        },
+        {
+          "percentile": 65,
+          "delay": "00:58:00"
+        },
+        {
+          "percentile": 70,
+          "delay": "01:17:00"
+        },
+        {
+          "percentile": 75,
+          "delay": "01:35:00"
+        },
+        {
+          "percentile": 80,
+          "delay": "01:35:00"
+        },
+        {
+          "percentile": 85,
+          "delay": "02:05:00"
+        },
+        {
+          "percentile": 90,
+          "delay": "02:29:00"
+        },
+        {
+          "percentile": 95,
+          "delay": "03:17:00"
+        }
+      ],
+      "numConsideredFlights": 16,
+      "numFlightsDelayedBrackets": [
+        {
+          "delayedTo": "-02:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-02:00:00",
+          "delayedTo": "-01:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-01:00:00",
+          "delayedTo": "-00:30:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-00:30:00",
+          "delayedTo": "-00:15:00",
+          "num": 4,
+          "percentage": 0.25
+        },
+        {
+          "delayedFrom": "-00:15:00",
+          "delayedTo": "00:15:00",
+          "num": 2,
+          "percentage": 0.125
+        },
+        {
+          "delayedFrom": "00:15:00",
+          "delayedTo": "00:30:00",
+          "num": 1,
+          "percentage": 0.0625
+        },
+        {
+          "delayedFrom": "00:30:00",
+          "delayedTo": "01:00:00",
+          "num": 4,
+          "percentage": 0.25
+        },
+        {
+          "delayedFrom": "01:00:00",
+          "delayedTo": "02:00:00",
+          "num": 2,
+          "percentage": 0.125
+        },
+        {
+          "delayedFrom": "02:00:00",
+          "num": 3,
+          "percentage": 0.1875
+        }
+      ],
+      "fromUtc": "2025-12-05 02:59",
+      "toUtc": "2026-03-05 02:59"
+    },
+    {
+      "airportIcao": "KCVG",
+      "class": "FlightAndHour",
+      "scheduledHourUtc": 14,
+      "medianDelay": "-00:16:00",
+      "delayPercentiles": [
+        {
+          "percentile": 5,
+          "delay": "-00:27:00"
+        },
+        {
+          "percentile": 10,
+          "delay": "-00:26:00"
+        },
+        {
+          "percentile": 15,
+          "delay": "-00:25:00"
+        },
+        {
+          "percentile": 20,
+          "delay": "-00:24:00"
+        },
+        {
+          "percentile": 25,
+          "delay": "-00:23:00"
+        },
+        {
+          "percentile": 30,
+          "delay": "-00:22:00"
+        },
+        {
+          "percentile": 35,
+          "delay": "-00:21:00"
+        },
+        {
+          "percentile": 40,
+          "delay": "-00:18:00"
+        },
+        {
+          "percentile": 45,
+          "delay": "-00:17:00"
+        },
+        {
+          "percentile": 50,
+          "delay": "-00:16:00"
+        },
+        {
+          "percentile": 55,
+          "delay": "-00:14:00"
+        },
+        {
+          "percentile": 60,
+          "delay": "-00:13:00"
+        },
+        {
+          "percentile": 65,
+          "delay": "-00:13:00"
+        },
+        {
+          "percentile": 70,
+          "delay": "-00:09:00"
+        },
+        {
+          "percentile": 75,
+          "delay": "-00:07:00"
+        },
+        {
+          "percentile": 80,
+          "delay": "-00:07:00"
+        },
+        {
+          "percentile": 85,
+          "delay": "00:00:00"
+        },
+        {
+          "percentile": 90,
+          "delay": "00:12:00"
+        },
+        {
+          "percentile": 95,
+          "delay": "03:26:00"
+        }
+      ],
+      "numConsideredFlights": 43,
+      "numFlightsDelayedBrackets": [
+        {
+          "delayedTo": "-02:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-02:00:00",
+          "delayedTo": "-01:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-01:00:00",
+          "delayedTo": "-00:30:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-00:30:00",
+          "delayedTo": "-00:15:00",
+          "num": 23,
+          "percentage": 0.5349
+        },
+        {
+          "delayedFrom": "-00:15:00",
+          "delayedTo": "00:15:00",
+          "num": 16,
+          "percentage": 0.3721
+        },
+        {
+          "delayedFrom": "00:15:00",
+          "delayedTo": "00:30:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "00:30:00",
+          "delayedTo": "01:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "01:00:00",
+          "delayedTo": "02:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "02:00:00",
+          "num": 4,
+          "percentage": 0.093
+        }
+      ],
+      "fromUtc": "2026-02-17 14:15",
+      "toUtc": "2026-05-18 14:15"
+    },
+    {
+      "airportIcao": "KEWR",
+      "class": "FlightAndHour",
+      "scheduledHourUtc": 1,
+      "medianDelay": "-00:10:00",
+      "delayPercentiles": [
+        {
+          "percentile": 5,
+          "delay": "-00:37:00"
+        },
+        {
+          "percentile": 10,
+          "delay": "-00:36:00"
+        },
+        {
+          "percentile": 15,
+          "delay": "-00:35:00"
+        },
+        {
+          "percentile": 20,
+          "delay": "-00:35:00"
+        },
+        {
+          "percentile": 25,
+          "delay": "-00:34:00"
+        },
+        {
+          "percentile": 30,
+          "delay": "-00:33:00"
+        },
+        {
+          "percentile": 35,
+          "delay": "-00:31:00"
+        },
+        {
+          "percentile": 40,
+          "delay": "-00:30:00"
+        },
+        {
+          "percentile": 45,
+          "delay": "-00:24:00"
+        },
+        {
+          "percentile": 50,
+          "delay": "-00:10:00"
+        },
+        {
+          "percentile": 55,
+          "delay": "-00:04:00"
+        },
+        {
+          "percentile": 60,
+          "delay": "00:00:00"
+        },
+        {
+          "percentile": 65,
+          "delay": "00:02:00"
+        },
+        {
+          "percentile": 70,
+          "delay": "00:02:00"
+        },
+        {
+          "percentile": 75,
+          "delay": "00:29:00"
+        },
+        {
+          "percentile": 80,
+          "delay": "00:56:00"
+        },
+        {
+          "percentile": 85,
+          "delay": "00:59:00"
+        },
+        {
+          "percentile": 90,
+          "delay": "01:25:00"
+        },
+        {
+          "percentile": 95,
+          "delay": "01:55:00"
+        }
+      ],
+      "numConsideredFlights": 15,
+      "numFlightsDelayedBrackets": [
+        {
+          "delayedTo": "-02:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-02:00:00",
+          "delayedTo": "-01:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-01:00:00",
+          "delayedTo": "-00:30:00",
+          "num": 6,
+          "percentage": 0.4
+        },
+        {
+          "delayedFrom": "-00:30:00",
+          "delayedTo": "-00:15:00",
+          "num": 1,
+          "percentage": 0.0667
+        },
+        {
+          "delayedFrom": "-00:15:00",
+          "delayedTo": "00:15:00",
+          "num": 4,
+          "percentage": 0.2667
+        },
+        {
+          "delayedFrom": "00:15:00",
+          "delayedTo": "00:30:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "00:30:00",
+          "delayedTo": "01:00:00",
+          "num": 2,
+          "percentage": 0.1333
+        },
+        {
+          "delayedFrom": "01:00:00",
+          "delayedTo": "02:00:00",
+          "num": 1,
+          "percentage": 0.0667
+        },
+        {
+          "delayedFrom": "02:00:00",
+          "num": 1,
+          "percentage": 0.0667
+        }
+      ],
+      "fromUtc": "2025-10-08 01:29",
+      "toUtc": "2026-01-06 01:29"
+    },
+    {
+      "airportIcao": "KEWR",
+      "class": "FlightAndHour",
+      "scheduledHourUtc": 18,
+      "medianDelay": "-00:16:00",
+      "delayPercentiles": [
+        {
+          "percentile": 5,
+          "delay": "-00:35:00"
+        },
+        {
+          "percentile": 10,
+          "delay": "-00:33:00"
+        },
+        {
+          "percentile": 15,
+          "delay": "-00:32:00"
+        },
+        {
+          "percentile": 20,
+          "delay": "-00:32:00"
+        },
+        {
+          "percentile": 25,
+          "delay": "-00:29:00"
+        },
+        {
+          "percentile": 30,
+          "delay": "-00:28:00"
+        },
+        {
+          "percentile": 35,
+          "delay": "-00:24:00"
+        },
+        {
+          "percentile": 40,
+          "delay": "-00:18:00"
+        },
+        {
+          "percentile": 45,
+          "delay": "-00:18:00"
+        },
+        {
+          "percentile": 50,
+          "delay": "-00:16:00"
+        },
+        {
+          "percentile": 55,
+          "delay": "-00:12:00"
+        },
+        {
+          "percentile": 60,
+          "delay": "-00:08:00"
+        },
+        {
+          "percentile": 65,
+          "delay": "-00:08:00"
+        },
+        {
+          "percentile": 70,
+          "delay": "-00:01:00"
+        },
+        {
+          "percentile": 75,
+          "delay": "00:10:00"
+        },
+        {
+          "percentile": 80,
+          "delay": "00:25:00"
+        },
+        {
+          "percentile": 85,
+          "delay": "00:32:00"
+        },
+        {
+          "percentile": 90,
+          "delay": "02:27:00"
+        },
+        {
+          "percentile": 95,
+          "delay": "04:25:00"
+        }
+      ],
+      "numConsideredFlights": 16,
+      "numFlightsDelayedBrackets": [
+        {
+          "delayedTo": "-02:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-02:00:00",
+          "delayedTo": "-01:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-01:00:00",
+          "delayedTo": "-00:30:00",
+          "num": 4,
+          "percentage": 0.25
+        },
+        {
+          "delayedFrom": "-00:30:00",
+          "delayedTo": "-00:15:00",
+          "num": 4,
+          "percentage": 0.25
+        },
+        {
+          "delayedFrom": "-00:15:00",
+          "delayedTo": "00:15:00",
+          "num": 4,
+          "percentage": 0.25
+        },
+        {
+          "delayedFrom": "00:15:00",
+          "delayedTo": "00:30:00",
+          "num": 1,
+          "percentage": 0.0625
+        },
+        {
+          "delayedFrom": "00:30:00",
+          "delayedTo": "01:00:00",
+          "num": 1,
+          "percentage": 0.0625
+        },
+        {
+          "delayedFrom": "01:00:00",
+          "delayedTo": "02:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "02:00:00",
+          "num": 2,
+          "percentage": 0.125
+        }
+      ],
+      "fromUtc": "2025-12-28 18:30",
+      "toUtc": "2026-03-28 18:30"
+    },
+    {
+      "airportIcao": "KGRB",
+      "class": "FlightAndHour",
+      "scheduledHourUtc": 19,
+      "medianDelay": "-00:10:00",
+      "delayPercentiles": [
+        {
+          "percentile": 5,
+          "delay": "-00:33:00"
+        },
+        {
+          "percentile": 10,
+          "delay": "-00:30:00"
+        },
+        {
+          "percentile": 15,
+          "delay": "-00:24:00"
+        },
+        {
+          "percentile": 20,
+          "delay": "-00:21:00"
+        },
+        {
+          "percentile": 25,
+          "delay": "-00:19:00"
+        },
+        {
+          "percentile": 30,
+          "delay": "-00:19:00"
+        },
+        {
+          "percentile": 35,
+          "delay": "-00:16:00"
+        },
+        {
+          "percentile": 40,
+          "delay": "-00:14:00"
+        },
+        {
+          "percentile": 45,
+          "delay": "-00:12:00"
+        },
+        {
+          "percentile": 50,
+          "delay": "-00:10:00"
+        },
+        {
+          "percentile": 55,
+          "delay": "-00:03:00"
+        },
+        {
+          "percentile": 60,
+          "delay": "00:15:00"
+        },
+        {
+          "percentile": 65,
+          "delay": "00:21:00"
+        },
+        {
+          "percentile": 70,
+          "delay": "00:22:00"
+        },
+        {
+          "percentile": 75,
+          "delay": "00:31:00"
+        },
+        {
+          "percentile": 80,
+          "delay": "01:53:00"
+        },
+        {
+          "percentile": 85,
+          "delay": "03:54:00"
+        },
+        {
+          "percentile": 90,
+          "delay": "04:36:00"
+        },
+        {
+          "percentile": 95,
+          "delay": "05:17:00"
+        }
+      ],
+      "numConsideredFlights": 14,
+      "numFlightsDelayedBrackets": [
+        {
+          "delayedTo": "-02:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-02:00:00",
+          "delayedTo": "-01:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-01:00:00",
+          "delayedTo": "-00:30:00",
+          "num": 2,
+          "percentage": 0.1429
+        },
+        {
+          "delayedFrom": "-00:30:00",
+          "delayedTo": "-00:15:00",
+          "num": 3,
+          "percentage": 0.2143
+        },
+        {
+          "delayedFrom": "-00:15:00",
+          "delayedTo": "00:15:00",
+          "num": 3,
+          "percentage": 0.2143
+        },
+        {
+          "delayedFrom": "00:15:00",
+          "delayedTo": "00:30:00",
+          "num": 2,
+          "percentage": 0.1429
+        },
+        {
+          "delayedFrom": "00:30:00",
+          "delayedTo": "01:00:00",
+          "num": 1,
+          "percentage": 0.0714
+        },
+        {
+          "delayedFrom": "01:00:00",
+          "delayedTo": "02:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "02:00:00",
+          "num": 3,
+          "percentage": 0.2143
+        }
+      ],
+      "fromUtc": "2026-06-25 19:05",
+      "toUtc": "2026-09-23 19:05"
+    },
+    {
+      "airportIcao": "KORD",
+      "class": "FlightAndHour",
+      "scheduledHourUtc": 11,
+      "medianDelay": "-00:30:00",
+      "delayPercentiles": [
+        {
+          "percentile": 5,
+          "delay": "-00:40:00"
+        },
+        {
+          "percentile": 10,
+          "delay": "-00:38:00"
+        },
+        {
+          "percentile": 15,
+          "delay": "-00:36:00"
+        },
+        {
+          "percentile": 20,
+          "delay": "-00:35:00"
+        },
+        {
+          "percentile": 25,
+          "delay": "-00:34:00"
+        },
+        {
+          "percentile": 30,
+          "delay": "-00:33:00"
+        },
+        {
+          "percentile": 35,
+          "delay": "-00:32:00"
+        },
+        {
+          "percentile": 40,
+          "delay": "-00:31:00"
+        },
+        {
+          "percentile": 45,
+          "delay": "-00:30:00"
+        },
+        {
+          "percentile": 50,
+          "delay": "-00:30:00"
+        },
+        {
+          "percentile": 55,
+          "delay": "-00:30:00"
+        },
+        {
+          "percentile": 60,
+          "delay": "-00:30:00"
+        },
+        {
+          "percentile": 65,
+          "delay": "-00:29:00"
+        },
+        {
+          "percentile": 70,
+          "delay": "-00:29:00"
+        },
+        {
+          "percentile": 75,
+          "delay": "-00:28:00"
+        },
+        {
+          "percentile": 80,
+          "delay": "-00:28:00"
+        },
+        {
+          "percentile": 85,
+          "delay": "-00:09:00"
+        },
+        {
+          "percentile": 90,
+          "delay": "00:08:00"
+        },
+        {
+          "percentile": 95,
+          "delay": "00:26:00"
+        }
+      ],
+      "numConsideredFlights": 6,
+      "numFlightsDelayedBrackets": [
+        {
+          "delayedTo": "-02:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-02:00:00",
+          "delayedTo": "-01:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-01:00:00",
+          "delayedTo": "-00:30:00",
+          "num": 3,
+          "percentage": 0.5
+        },
+        {
+          "delayedFrom": "-00:30:00",
+          "delayedTo": "-00:15:00",
+          "num": 2,
+          "percentage": 0.3333
+        },
+        {
+          "delayedFrom": "-00:15:00",
+          "delayedTo": "00:15:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "00:15:00",
+          "delayedTo": "00:30:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "00:30:00",
+          "delayedTo": "01:00:00",
+          "num": 1,
+          "percentage": 0.1667
+        },
+        {
+          "delayedFrom": "01:00:00",
+          "delayedTo": "02:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "02:00:00",
+          "num": 0,
+          "percentage": 0
+        }
+      ],
+      "fromUtc": "2026-04-02 11:30",
+      "toUtc": "2026-07-01 11:30"
+    },
+    {
+      "airportIcao": "KORD",
+      "class": "FlightAndHour",
+      "scheduledHourUtc": 14,
+      "medianDelay": "-00:15:00",
+      "delayPercentiles": [
+        {
+          "percentile": 5,
+          "delay": "-00:38:00"
+        },
+        {
+          "percentile": 10,
+          "delay": "-00:32:00"
+        },
+        {
+          "percentile": 15,
+          "delay": "-00:29:00"
+        },
+        {
+          "percentile": 20,
+          "delay": "-00:28:00"
+        },
+        {
+          "percentile": 25,
+          "delay": "-00:25:00"
+        },
+        {
+          "percentile": 30,
+          "delay": "-00:22:00"
+        },
+        {
+          "percentile": 35,
+          "delay": "-00:20:00"
+        },
+        {
+          "percentile": 40,
+          "delay": "-00:19:00"
+        },
+        {
+          "percentile": 45,
+          "delay": "-00:17:00"
+        },
+        {
+          "percentile": 50,
+          "delay": "-00:15:00"
+        },
+        {
+          "percentile": 55,
+          "delay": "-00:12:00"
+        },
+        {
+          "percentile": 60,
+          "delay": "-00:11:00"
+        },
+        {
+          "percentile": 65,
+          "delay": "-00:09:00"
+        },
+        {
+          "percentile": 70,
+          "delay": "-00:05:00"
+        },
+        {
+          "percentile": 75,
+          "delay": "00:08:00"
+        },
+        {
+          "percentile": 80,
+          "delay": "01:18:00"
+        },
+        {
+          "percentile": 85,
+          "delay": "02:12:00"
+        },
+        {
+          "percentile": 90,
+          "delay": "03:28:00"
+        },
+        {
+          "percentile": 95,
+          "delay": "03:55:00"
+        }
+      ],
+      "numConsideredFlights": 71,
+      "numFlightsDelayedBrackets": [
+        {
+          "delayedTo": "-02:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-02:00:00",
+          "delayedTo": "-01:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-01:00:00",
+          "delayedTo": "-00:30:00",
+          "num": 10,
+          "percentage": 0.1408
+        },
+        {
+          "delayedFrom": "-00:30:00",
+          "delayedTo": "-00:15:00",
+          "num": 24,
+          "percentage": 0.338
+        },
+        {
+          "delayedFrom": "-00:15:00",
+          "delayedTo": "00:15:00",
+          "num": 20,
+          "percentage": 0.2817
+        },
+        {
+          "delayedFrom": "00:15:00",
+          "delayedTo": "00:30:00",
+          "num": 1,
+          "percentage": 0.0141
+        },
+        {
+          "delayedFrom": "00:30:00",
+          "delayedTo": "01:00:00",
+          "num": 1,
+          "percentage": 0.0141
+        },
+        {
+          "delayedFrom": "01:00:00",
+          "delayedTo": "02:00:00",
+          "num": 4,
+          "percentage": 0.0563
+        },
+        {
+          "delayedFrom": "02:00:00",
+          "num": 11,
+          "percentage": 0.1549
+        }
+      ],
+      "fromUtc": "2026-07-26 14:35",
+      "toUtc": "2026-10-24 14:35"
+    },
+    {
+      "airportIcao": "KORF",
+      "class": "FlightAndHour",
+      "scheduledHourUtc": 20,
+      "medianDelay": "-00:18:00",
+      "delayPercentiles": [
+        {
+          "percentile": 5,
+          "delay": "-00:25:00"
+        },
+        {
+          "percentile": 10,
+          "delay": "-00:23:00"
+        },
+        {
+          "percentile": 15,
+          "delay": "-00:23:00"
+        },
+        {
+          "percentile": 20,
+          "delay": "-00:23:00"
+        },
+        {
+          "percentile": 25,
+          "delay": "-00:22:00"
+        },
+        {
+          "percentile": 30,
+          "delay": "-00:21:00"
+        },
+        {
+          "percentile": 35,
+          "delay": "-00:21:00"
+        },
+        {
+          "percentile": 40,
+          "delay": "-00:20:00"
+        },
+        {
+          "percentile": 45,
+          "delay": "-00:19:00"
+        },
+        {
+          "percentile": 50,
+          "delay": "-00:18:00"
+        },
+        {
+          "percentile": 55,
+          "delay": "-00:17:00"
+        },
+        {
+          "percentile": 60,
+          "delay": "-00:12:00"
+        },
+        {
+          "percentile": 65,
+          "delay": "-00:06:00"
+        },
+        {
+          "percentile": 70,
+          "delay": "00:08:00"
+        },
+        {
+          "percentile": 75,
+          "delay": "00:37:00"
+        },
+        {
+          "percentile": 80,
+          "delay": "00:49:00"
+        },
+        {
+          "percentile": 85,
+          "delay": "01:25:00"
+        },
+        {
+          "percentile": 90,
+          "delay": "02:39:00"
+        },
+        {
+          "percentile": 95,
+          "delay": "03:07:00"
+        }
+      ],
+      "numConsideredFlights": 20,
+      "numFlightsDelayedBrackets": [
+        {
+          "delayedTo": "-02:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-02:00:00",
+          "delayedTo": "-01:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-01:00:00",
+          "delayedTo": "-00:30:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-00:30:00",
+          "delayedTo": "-00:15:00",
+          "num": 12,
+          "percentage": 0.6
+        },
+        {
+          "delayedFrom": "-00:15:00",
+          "delayedTo": "00:15:00",
+          "num": 2,
+          "percentage": 0.1
+        },
+        {
+          "delayedFrom": "00:15:00",
+          "delayedTo": "00:30:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "00:30:00",
+          "delayedTo": "01:00:00",
+          "num": 2,
+          "percentage": 0.1
+        },
+        {
+          "delayedFrom": "01:00:00",
+          "delayedTo": "02:00:00",
+          "num": 1,
+          "percentage": 0.05
+        },
+        {
+          "delayedFrom": "02:00:00",
+          "num": 3,
+          "percentage": 0.15
+        }
+      ],
+      "fromUtc": "2025-11-11 20:27",
+      "toUtc": "2026-02-09 20:27"
+    },
+    {
+      "airportIcao": "KPIT",
+      "class": "FlightAndHour",
+      "scheduledHourUtc": 21,
+      "medianDelay": "-00:05:00",
+      "delayPercentiles": [
+        {
+          "percentile": 5,
+          "delay": "-00:05:00"
+        },
+        {
+          "percentile": 10,
+          "delay": "-00:05:00"
+        },
+        {
+          "percentile": 15,
+          "delay": "-00:05:00"
+        },
+        {
+          "percentile": 20,
+          "delay": "-00:05:00"
+        },
+        {
+          "percentile": 25,
+          "delay": "-00:05:00"
+        },
+        {
+          "percentile": 30,
+          "delay": "-00:05:00"
+        },
+        {
+          "percentile": 35,
+          "delay": "-00:05:00"
+        },
+        {
+          "percentile": 40,
+          "delay": "-00:05:00"
+        },
+        {
+          "percentile": 45,
+          "delay": "-00:05:00"
+        },
+        {
+          "percentile": 50,
+          "delay": "-00:05:00"
+        },
+        {
+          "percentile": 55,
+          "delay": "-00:05:00"
+        },
+        {
+          "percentile": 60,
+          "delay": "-00:05:00"
+        },
+        {
+          "percentile": 65,
+          "delay": "-00:05:00"
+        },
+        {
+          "percentile": 70,
+          "delay": "-00:05:00"
+        },
+        {
+          "percentile": 75,
+          "delay": "-00:05:00"
+        },
+        {
+          "percentile": 80,
+          "delay": "-00:05:00"
+        },
+        {
+          "percentile": 85,
+          "delay": "00:02:00"
+        },
+        {
+          "percentile": 90,
+          "delay": "00:24:00"
+        },
+        {
+          "percentile": 95,
+          "delay": "00:46:00"
+        }
+      ],
+      "numConsideredFlights": 7,
+      "numFlightsDelayedBrackets": [
+        {
+          "delayedTo": "-02:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-02:00:00",
+          "delayedTo": "-01:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-01:00:00",
+          "delayedTo": "-00:30:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-00:30:00",
+          "delayedTo": "-00:15:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-00:15:00",
+          "delayedTo": "00:15:00",
+          "num": 6,
+          "percentage": 0.8571
+        },
+        {
+          "delayedFrom": "00:15:00",
+          "delayedTo": "00:30:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "00:30:00",
+          "delayedTo": "01:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "01:00:00",
+          "delayedTo": "02:00:00",
+          "num": 1,
+          "percentage": 0.1429
+        },
+        {
+          "delayedFrom": "02:00:00",
+          "num": 0,
+          "percentage": 0
+        }
+      ],
+      "fromUtc": "2026-08-02 21:13",
+      "toUtc": "2026-10-31 21:13"
+    },
+    {
+      "airportIcao": "KPIT",
+      "class": "FlightAndHour",
+      "scheduledHourUtc": 22,
+      "medianDelay": "-00:05:00",
+      "delayPercentiles": [
+        {
+          "percentile": 5,
+          "delay": "-00:24:00"
+        },
+        {
+          "percentile": 10,
+          "delay": "-00:23:00"
+        },
+        {
+          "percentile": 15,
+          "delay": "-00:20:00"
+        },
+        {
+          "percentile": 20,
+          "delay": "-00:17:00"
+        },
+        {
+          "percentile": 25,
+          "delay": "-00:11:00"
+        },
+        {
+          "percentile": 30,
+          "delay": "-00:05:00"
+        },
+        {
+          "percentile": 35,
+          "delay": "-00:05:00"
+        },
+        {
+          "percentile": 40,
+          "delay": "-00:05:00"
+        },
+        {
+          "percentile": 45,
+          "delay": "-00:05:00"
+        },
+        {
+          "percentile": 50,
+          "delay": "-00:05:00"
+        },
+        {
+          "percentile": 55,
+          "delay": "-00:05:00"
+        },
+        {
+          "percentile": 60,
+          "delay": "-00:04:00"
+        },
+        {
+          "percentile": 65,
+          "delay": "00:06:00"
+        },
+        {
+          "percentile": 70,
+          "delay": "00:13:00"
+        },
+        {
+          "percentile": 75,
+          "delay": "00:46:00"
+        },
+        {
+          "percentile": 80,
+          "delay": "00:50:00"
+        },
+        {
+          "percentile": 85,
+          "delay": "01:05:00"
+        },
+        {
+          "percentile": 90,
+          "delay": "01:30:00"
+        },
+        {
+          "percentile": 95,
+          "delay": "02:55:00"
+        }
+      ],
+      "numConsideredFlights": 25,
+      "numFlightsDelayedBrackets": [
+        {
+          "delayedTo": "-02:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-02:00:00",
+          "delayedTo": "-01:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-01:00:00",
+          "delayedTo": "-00:30:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-00:30:00",
+          "delayedTo": "-00:15:00",
+          "num": 6,
+          "percentage": 0.24
+        },
+        {
+          "delayedFrom": "-00:15:00",
+          "delayedTo": "00:15:00",
+          "num": 12,
+          "percentage": 0.48
+        },
+        {
+          "delayedFrom": "00:15:00",
+          "delayedTo": "00:30:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "00:30:00",
+          "delayedTo": "01:00:00",
+          "num": 3,
+          "percentage": 0.12
+        },
+        {
+          "delayedFrom": "01:00:00",
+          "delayedTo": "02:00:00",
+          "num": 2,
+          "percentage": 0.08
+        },
+        {
+          "delayedFrom": "02:00:00",
+          "num": 2,
+          "percentage": 0.08
+        }
+      ],
+      "fromUtc": "2026-08-30 22:13",
+      "toUtc": "2026-11-28 22:13"
+    },
+    {
+      "airportIcao": "KSDF",
+      "class": "FlightAndHour",
+      "scheduledHourUtc": 13,
+      "medianDelay": "-00:19:00",
+      "delayPercentiles": [
+        {
+          "percentile": 5,
+          "delay": "-00:29:00"
+        },
+        {
+          "percentile": 10,
+          "delay": "-00:26:00"
+        },
+        {
+          "percentile": 15,
+          "delay": "-00:23:00"
+        },
+        {
+          "percentile": 20,
+          "delay": "-00:20:00"
+        },
+        {
+          "percentile": 25,
+          "delay": "-00:19:00"
+        },
+        {
+          "percentile": 30,
+          "delay": "-00:19:00"
+        },
+        {
+          "percentile": 35,
+          "delay": "-00:19:00"
+        },
+        {
+          "percentile": 40,
+          "delay": "-00:19:00"
+        },
+        {
+          "percentile": 45,
+          "delay": "-00:19:00"
+        },
+        {
+          "percentile": 50,
+          "delay": "-00:19:00"
+        },
+        {
+          "percentile": 55,
+          "delay": "-00:15:00"
+        },
+        {
+          "percentile": 60,
+          "delay": "-00:12:00"
+        },
+        {
+          "percentile": 65,
+          "delay": "-00:05:00"
+        },
+        {
+          "percentile": 70,
+          "delay": "00:01:00"
+        },
+        {
+          "percentile": 75,
+          "delay": "00:06:00"
+        },
+        {
+          "percentile": 80,
+          "delay": "00:12:00"
+        },
+        {
+          "percentile": 85,
+          "delay": "00:22:00"
+        },
+        {
+          "percentile": 90,
+          "delay": "00:32:00"
+        },
+        {
+          "percentile": 95,
+          "delay": "00:45:00"
+        }
+      ],
+      "numConsideredFlights": 11,
+      "numFlightsDelayedBrackets": [
+        {
+          "delayedTo": "-02:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-02:00:00",
+          "delayedTo": "-01:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "-01:00:00",
+          "delayedTo": "-00:30:00",
+          "num": 1,
+          "percentage": 0.0909
+        },
+        {
+          "delayedFrom": "-00:30:00",
+          "delayedTo": "-00:15:00",
+          "num": 5,
+          "percentage": 0.4545
+        },
+        {
+          "delayedFrom": "-00:15:00",
+          "delayedTo": "00:15:00",
+          "num": 3,
+          "percentage": 0.2727
+        },
+        {
+          "delayedFrom": "00:15:00",
+          "delayedTo": "00:30:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "00:30:00",
+          "delayedTo": "01:00:00",
+          "num": 2,
+          "percentage": 0.1818
+        },
+        {
+          "delayedFrom": "01:00:00",
+          "delayedTo": "02:00:00",
+          "num": 0,
+          "percentage": 0
+        },
+        {
+          "delayedFrom": "02:00:00",
+          "num": 0,
+          "percentage": 0
+        }
+      ],
+      "fromUtc": "2026-03-02 13:27",
+      "toUtc": "2026-05-31 13:27"
+    }
+  ]
+}
