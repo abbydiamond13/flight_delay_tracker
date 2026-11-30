@@ -9,9 +9,11 @@ Models: Describe what the app's data looks like.
     - DelayStats, DelayBracket, and DelayPercentile: The stats that the app will work with later, including median delay, number of flights, delay ranges, and percentiles.
 - **flight_query.dart**
     This file is so users can search using multiple facts (flight number, departure airport, and arrival airport). It also allows users to save flights for later (the hash code). It puts all the necessary data into one object. 
+Services:
+- talk about actual API data and then the mock data and the differences. Based on LaunchLibrary and JSONMessageService
 
-
-
+Build Instructions: 
+Pass your personal API key on the command line
 
 
 Future work: doing to/from search
