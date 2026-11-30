@@ -4,10 +4,11 @@ Furthermore, flights in the morning are less likely to delay than flights in the
 MVVM Explanation:
 Models: Describe what the app's data looks like. 
 - **flight_delay_stats.dart**
-    This file turns the AeroDataBox JSON response into dart objects the app can work with later. The one roadblock in this part that I am glad I caught was that one flight number may have multiple origins and destinations, so this class made sure that it can parse it and choose the correct one in the ViewModel. Additionally, the JSON is nested unlike the examples we did in class, so there needed to be more layers.
+    This file turns the AeroDataBox JSON response into dart objects the app can work with later. The one roadblock in this part that I am glad I caught was that one flight number may have multiple origins and destinations, so this class made sure that it can parse it and choose the correct one in the ViewModel. Additionally, the JSON is nested unlike the examples we did in class, so there needed to be more layers. 
     - FlightDelayStats: the full response for one particular flight number.
     - DelayStats, DelayBracket, and DelayPercentile: The stats that the app will work with later, including median delay, number of flights, delay ranges, and percentiles.
-
+- **flight_query.dart**
+    This file is so users can search using multiple facts (flight number, departure airport, and arrival airport). It also allows users to save flights for later (the hash code). It puts all the necessary data into one object. 
 
 
 
