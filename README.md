@@ -1,17 +1,17 @@
-# flight_delay_tracker
+For my final project, I decided to make an app that tracks how often a particular flight is delayed. This idea stemmed from the fact I fly the same route from Newark to Pittsburgh and back very often, and I feel like it has been delayed a disproportionate amount. This is true, since that flight is sent 4-5 times a day, while larger flights with more people to further destinations may only have one or two flights a day. So, when faced with which flights to delay, airlines and air traffic control may pick a smaller/more frequent route to delay instead.
+Furthermore, flights in the morning are less likely to delay than flights in the evening. This is especially the case for planes that fly multiple routes in one day, because a small delay in the morning can snowball into a large delay in the evening. This app is made for frequent travelers who want to get the most out of their traveling experience, and for non frequent travelers to make sure their important flights will not be delayed. It can also be used for people hunting for airline credits. After a pile of delays and cancellations, sometimes airlines offer lots of credit to travelers as a thank you, or to move to a later flight. This is great for travelers without important destinations and can afford an extra day. 
 
-A new Flutter project.
+MVVM Explanation:
+Models: Describe what the app's data looks like. 
+- **flight_delay_stats.dart**
+    This file turns the AeroDataBox JSON response into dart objects the app can work with later. The one roadblock in this part that I am glad I caught was that one flight number may have multiple origins and destinations, so this class made sure that it can parse it and choose the correct one in the ViewModel. Additionally, the JSON is nested unlike the examples we did in class, so there needed to be more layers.
+    - FlightDelayStats: the full response for one particular flight number.
+    - DelayStats, DelayBracket, and DelayPercentile: The stats that the app will work with later, including median delay, number of flights, delay ranges, and percentiles.
 
-## Getting Started
 
-This project is a starting point for a Flutter application.
 
-A few resources to get you started if this is your first Flutter project:
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+
+Future work: doing to/from search
+
