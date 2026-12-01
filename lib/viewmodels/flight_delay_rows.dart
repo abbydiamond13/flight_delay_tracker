@@ -1,7 +1,7 @@
 import '../models/flight_query.dart';
 
 //Display-ready data for the future flight detail screen. All the math for displaying
-//and formatting happens in this layer. There are three classes here showing what I want 
+//and formatting happens in the VM layer. There are three classes here showing what I want 
 //to display in the app. Based on MP3s PositionRow. 
 
 // How good/bad a delay is. Will correspond to a color later down the road.

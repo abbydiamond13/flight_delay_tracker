@@ -19,10 +19,20 @@ Services: Hand data to the VMs as models.
     Loads the sample data taken as a JSON from the AeroDataBox website from one call. This is to prevent using my API limit and this project costing money. Based on MP2s JsonMessageService. 
 - **config.dart** 
     Makes sure the API key is read as the app starts up, so it's not hardcoded into the code and therefore on github. 
+ViewModels:
+- **flight_delay_rows.dart**
+    The display-ready classes the detail screen shows. Similar to MP3s PositionRow. All fields are final and pre-formatted.
+- **flight_delay_builder.dart**
+    Builds classes from the raw models. Picks the right route, does math for on time percentages, builds the chart, and writes a summary. Simular to the PortfolioVM.rows getter.
+   
+
 
 
 Build Instructions: 
 Pass your personal API key on the command line
+
+Possible edge cases:
+flight number that doesn't exist (especially when we are using mock data)
 
 
 Future work: doing to/from search
