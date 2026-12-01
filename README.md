@@ -24,8 +24,12 @@ ViewModels:
     The display-ready classes the detail screen shows. Similar to MP3s PositionRow. All fields are final and pre-formatted.
 - **flight_delay_builder.dart**
     Builds classes from the raw models. Picks the right route, does math for on time percentages, builds the chart, and writes a summary. Simular to the PortfolioVM.rows getter.
-   
+- **flight_search_vm.dart**
+    Runs the flight searches and also does state management. Similar to LaunchListVM. Makes sure the users input is correct as well.
 
+
+Testing:
+VM unit test first
 
 
 Build Instructions: 
