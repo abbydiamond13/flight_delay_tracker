@@ -9,8 +9,17 @@ Models: Describe what the app's data looks like.
     - DelayStats, DelayBracket, and DelayPercentile: The stats that the app will work with later, including median delay, number of flights, delay ranges, and percentiles.
 - **flight_query.dart**
     This file is so users can search using multiple facts (flight number, departure airport, and arrival airport). It also allows users to save flights for later (the hash code). It puts all the necessary data into one object. 
-Services:
-- talk about actual API data and then the mock data and the differences. Based on LaunchLibrary and JSONMessageService
+Services: Hand data to the VMs as models. 
+- **flight_delay_source.dart**
+    The interface both services follow, so the VM works with either one without knowing which it has. Also holds the shared error types and the JSON parsing function.
+    Based on MP2's MessageService interface. JSON parsing happens on an isolate to prevent UI freezes.
+- **aerodatabox_service.dart**
+    Used when we actually want to use the real API. Based on LaunchLibraryAPI from class. There are also failures that can happen that times the request out.
+- **mock_flight_delay_service.dart**
+    Loads the sample data taken as a JSON from the AeroDataBox website from one call. This is to prevent using my API limit and this project costing money. Based on MP2s JsonMessageService. 
+- **config.dart** 
+    Makes sure the API key is read as the app starts up, so it's not hardcoded into the code and therefore on github. 
+
 
 Build Instructions: 
 Pass your personal API key on the command line
