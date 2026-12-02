@@ -26,10 +26,15 @@ ViewModels:
     Builds classes from the raw models. Picks the right route, does math for on time percentages, builds the chart, and writes a summary. Simular to the PortfolioVM.rows getter.
 - **flight_search_vm.dart**
     Runs the flight searches and also does state management. Similar to LaunchListVM. Makes sure the users input is correct as well.
+- **flight_search_vm.dart**
+    Controls the list of flights. The drag and drop gesture saves a flight, and swipe deletes it. Also makes sure the same flight can't be saved twice. 
+
 
 
 Testing:
 VM unit test first
+- **flight_search_vm_test.dart** - VM unit test using a fake data source as well as the saved UA 4474 data to not max out our API credits. Makes sure the route shows the right delay numbers and states. 
+
 
 
 Build Instructions: 
@@ -40,4 +45,5 @@ flight number that doesn't exist (especially when we are using mock data)
 
 
 Future work: doing to/from search
+
 
