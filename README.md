@@ -29,6 +29,10 @@ ViewModels:
 - **flight_search_vm.dart**
     Controls the list of flights. The drag and drop gesture saves a flight, and swipe deletes it. Also makes sure the same flight can't be saved twice. 
 
+Main
+**app.dart, main.dart**
+    Registers the services and VMs with MultiProvider. Based on what we have done for all the MPs when coding this part of the app. Also added a mock home_screen file so we can test the app before coding the actual UI.
+
 
 
 Testing:
