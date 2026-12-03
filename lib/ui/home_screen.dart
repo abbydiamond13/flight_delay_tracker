@@ -1,20 +1,10 @@
 import 'package:material_ui/material_ui.dart';
-import '../config.dart';
+import 'search_screen.dart';
 
-// fake placeholde home screen so we can test
+// another placeholder to replace the placeholder - just shows the search screen for now
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
 
   @override
-  Widget build(BuildContext context) {
-    return Scaffold(
-      appBar: AppBar(title: const Text('Flight Delay Tracker')),
-      body: Center(
-        child: Text(
-          useMockData ? 'Running with mock data' : 'Running with the live API',
-          style: Theme.of(context).textTheme.titleMedium,
-        ),
-      ),
-    );
-  }
+  Widget build(BuildContext context) => const SearchScreen();
 }
