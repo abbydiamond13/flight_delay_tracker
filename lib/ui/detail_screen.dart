@@ -1,6 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
-
+import 'save_flight_drag.dart';
 import '../viewmodels/flight_delay_rows.dart';
 import '../viewmodels/flight_search_vm.dart';
 
@@ -58,6 +58,7 @@ class DetailScreen extends StatelessWidget {
 
     return Scaffold(
       appBar: AppBar(title: Text(details.flightNumberLabel)),
+      bottomNavigationBar: SaveDropZone(query: details.query),
       body: SafeArea(
         child: Center(
           child: ConstrainedBox(
@@ -65,6 +66,9 @@ class DetailScreen extends StatelessWidget {
             child: ListView(
               padding: const EdgeInsets.all(16),
               children: [
+                FlightDragChip(query: details.query),
+                const SizedBox(height: 16),
+                
                 // overview
                 Text(details.routeLabel, style: theme.textTheme.headlineSmall),
                 const SizedBox(height: 4),
