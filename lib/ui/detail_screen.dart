@@ -1,5 +1,6 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
+
 import '../viewmodels/flight_delay_rows.dart';
 import '../viewmodels/flight_search_vm.dart';
 
@@ -12,15 +13,45 @@ class DetailScreen extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     // show the result the VM made
-    final details = context.watch<FlightSearchVM>().result;
+    final vm = context.watch<FlightSearchVM>();
+    final details = vm.result;
     final theme = Theme.of(context);
 
-    // if the search has yes to start
+    // Loading: a saved flight was opened and its search is still running.
+    if (vm.busy) {
+      return Scaffold(
+        appBar: AppBar(),
+        body: const Center(child: CircularProgressIndicator()),
+      );
+    }
+
+    // No result: show the error or empty message, or a default.
     if (details == null) {
       return Scaffold(
         appBar: AppBar(),
-        body: const Center(
-          child: Text('Search for a flight to see its details.'),
+        body: Center(
+          child: Padding(
+            padding: const EdgeInsets.all(24),
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                Text(
+                  vm.error ??
+                      vm.emptyMessage ??
+                      'Search for a flight to see its details.',
+                  textAlign: TextAlign.center,
+                ),
+                // Error only: let the user try the same search again.
+                if (vm.error != null) ...[
+                  const SizedBox(height: 12),
+                  OutlinedButton(
+                    onPressed: () => context.read<FlightSearchVM>().retry(),
+                    child: const Text('Try again'),
+                  ),
+                ],
+              ],
+            ),
+          ),
         ),
       );
     }
@@ -39,8 +70,9 @@ class DetailScreen extends StatelessWidget {
                 const SizedBox(height: 4),
                 Text(
                   details.headlineLabel,
-                  style: theme.textTheme.titleMedium
-                      ?.copyWith(color: theme.colorScheme.primary),
+                  style: theme.textTheme.titleMedium?.copyWith(
+                    color: theme.colorScheme.primary,
+                  ),
                 ),
                 const SizedBox(height: 8),
                 Text(details.summaryLabel, style: theme.textTheme.bodyLarge),
@@ -50,8 +82,9 @@ class DetailScreen extends StatelessWidget {
                   const SizedBox(height: 8),
                   Text(
                     note,
-                    style: theme.textTheme.bodyMedium
-                        ?.copyWith(color: theme.colorScheme.error),
+                    style: theme.textTheme.bodyMedium?.copyWith(
+                      color: theme.colorScheme.error,
+                    ),
                   ),
                 ],
                 const SizedBox(height: 16),
@@ -139,11 +172,15 @@ class _AirportCard extends StatelessWidget {
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      Text(card.onTimeLabel,
-                          style: theme.textTheme.titleMedium),
+                      Text(
+                        card.onTimeLabel,
+                        style: theme.textTheme.titleMedium,
+                      ),
                       const SizedBox(height: 4),
-                      Text('Typically ${card.medianLabel.toLowerCase()}',
-                          style: theme.textTheme.bodyMedium),
+                      Text(
+                        'Typically ${card.medianLabel.toLowerCase()}',
+                        style: theme.textTheme.bodyMedium,
+                      ),
                     ],
                   ),
                 ),
@@ -155,9 +192,12 @@ class _AirportCard extends StatelessWidget {
             for (final bar in card.bars) _DelayBar(bar: bar),
 
             const SizedBox(height: 8),
-            Text(card.sampleLabel,
-                style: theme.textTheme.bodySmall
-                    ?.copyWith(color: theme.colorScheme.onSurfaceVariant)),
+            Text(
+              card.sampleLabel,
+              style: theme.textTheme.bodySmall?.copyWith(
+                color: theme.colorScheme.onSurfaceVariant,
+              ),
+            ),
           ],
         ),
       ),
@@ -187,8 +227,10 @@ class _OnTimeRing extends StatelessWidget {
             color: Colors.green.shade700,
           ),
           Center(
-            child: Text('${(fraction * 100).round()}%',
-                style: theme.textTheme.titleMedium),
+            child: Text(
+              '${(fraction * 100).round()}%',
+              style: theme.textTheme.titleMedium,
+            ),
           ),
         ],
       ),

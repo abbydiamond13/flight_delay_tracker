@@ -43,6 +43,10 @@ VM unit test first
     VM unit test using a fake data source as well as the saved UA 4474 data to not max out our API credits. Makes sure the route shows the right delay numbers and states. 
 - **detail_screen.dart**
     The details that pop up when you press a card. 
+- **home_screen_dart**
+    Shows the bottom bar and can switch between screens.
+- **my_flights_screen.dart**
+    The saved flights list. Tapping it runs the search again and opens the detail screen. Also will show instructions on how to save a flight if there is nothing there.
 
 
 
