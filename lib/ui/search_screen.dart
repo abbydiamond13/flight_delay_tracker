@@ -1,8 +1,9 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
+
 import '../viewmodels/flight_delay_rows.dart';
 import '../viewmodels/flight_search_vm.dart';
-
+import 'detail_screen.dart';
 
 //The search screen - type a flight number/route and see the result
 //Based on the MP3 HomeScreen. Watched the VM to show state.
@@ -30,12 +31,12 @@ class _SearchScreenState extends State<SearchScreen> {
 
   //Sends the text to the VM, checks in, runs the search, and updates the state
   void _search() {
-    FocusScope.of(context).unfocus(); 
+    FocusScope.of(context).unfocus();
     context.read<FlightSearchVM>().search(
-          _flightController.text,
-          from: _fromController.text,
-          to: _toController.text,
-        );
+      _flightController.text,
+      from: _fromController.text,
+      to: _toController.text,
+    );
   }
 
   @override
@@ -132,7 +133,6 @@ class _SearchScreenState extends State<SearchScreen> {
                 const SizedBox(height: 24),
 
                 _buildResult(vm),
-                
               ],
             ),
           ),
@@ -147,9 +147,7 @@ class _SearchScreenState extends State<SearchScreen> {
     if (vm.busy) {
       return const Padding(
         padding: EdgeInsets.all(24),
-        child: Center(
-          child: CircularProgressIndicator(),
-        ),
+        child: Center(child: CircularProgressIndicator()),
       );
     }
 
@@ -169,12 +167,13 @@ class _SearchScreenState extends State<SearchScreen> {
       return _MessageState(
         icon: Icons.search_off,
         title: 'No delay history',
-        message: '${vm.emptyMessage!} Check the flight number, or leave '
+        message:
+            '${vm.emptyMessage!} Check the flight number, or leave '
             'From and To blank to see any route.',
       );
     }
 
-    // Loaded 
+    // Loaded
     final result = vm.result;
     if (result != null) return _ResultSummary(details: result);
 
@@ -182,7 +181,8 @@ class _SearchScreenState extends State<SearchScreen> {
     return const _MessageState(
       icon: Icons.flight_takeoff,
       title: 'Check a flight',
-      message: 'Enter a flight number, like UA4474. Add airports to look at '
+      message:
+          'Enter a flight number, like UA4474. Add airports to look at '
           'one route.',
     );
   }
@@ -211,11 +211,17 @@ class _MessageState extends StatelessWidget {
       children: [
         Icon(icon, size: 48, color: theme.colorScheme.primary),
         const SizedBox(height: 12),
-        Text(title,
-            style: theme.textTheme.titleMedium, textAlign: TextAlign.center),
+        Text(
+          title,
+          style: theme.textTheme.titleMedium,
+          textAlign: TextAlign.center,
+        ),
         const SizedBox(height: 4),
-        Text(message,
-            style: theme.textTheme.bodyMedium, textAlign: TextAlign.center),
+        Text(
+          message,
+          style: theme.textTheme.bodyMedium,
+          textAlign: TextAlign.center,
+        ),
         if (actionLabel != null) ...[
           const SizedBox(height: 12),
           OutlinedButton(onPressed: onAction, child: Text(actionLabel!)),
@@ -225,7 +231,7 @@ class _MessageState extends StatelessWidget {
   }
 }
 
-// summary of the result for detail screen later
+// summary of the result, tap to open detail screen
 class _ResultSummary extends StatelessWidget {
   const _ResultSummary({required this.details});
 
@@ -235,41 +241,71 @@ class _ResultSummary extends StatelessWidget {
   Widget build(BuildContext context) {
     final theme = Theme.of(context);
     return Card(
-      child: Padding(
-        padding: const EdgeInsets.all(16),
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            Text('${details.flightNumberLabel}  ${details.routeLabel}',
-                style: theme.textTheme.titleLarge),
-            const SizedBox(height: 4),
-            Text(details.headlineLabel,
-                style: theme.textTheme.titleMedium
-                    ?.copyWith(color: theme.colorScheme.primary)),
-            const SizedBox(height: 8),
-            Text(details.summaryLabel, style: theme.textTheme.bodyMedium),
-
-            // On time numbers for each end up the trip
-            const SizedBox(height: 8),
-            if (details.departure != null)
+      clipBehavior: Clip.antiAlias,
+      child: InkWell(
+        onTap: () => Navigator.push(
+          context,
+          MaterialPageRoute(builder: (_) => const DetailScreen()),
+        ),
+        child: Padding(
+          padding: const EdgeInsets.all(16),
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
               Text(
+                '${details.flightNumberLabel}  ${details.routeLabel}',
+                style: theme.textTheme.titleLarge,
+              ),
+              const SizedBox(height: 4),
+              Text(
+                details.headlineLabel,
+                style: theme.textTheme.titleMedium?.copyWith(
+                  color: theme.colorScheme.primary,
+                ),
+              ),
+              const SizedBox(height: 8),
+              Text(details.summaryLabel, style: theme.textTheme.bodyMedium),
+
+              // On time numbers for each end up the trip
+              const SizedBox(height: 8),
+              if (details.departure != null)
+                Text(
                   '${details.departure!.titleLabel}: '
                   '${details.departure!.onTimeLabel}',
-                  style: theme.textTheme.bodyMedium),
-            if (details.arrival != null)
-              Text(
+                  style: theme.textTheme.bodyMedium,
+                ),
+              if (details.arrival != null)
+                Text(
                   '${details.arrival!.titleLabel}: '
                   '${details.arrival!.onTimeLabel}',
-                  style: theme.textTheme.bodyMedium),
+                  style: theme.textTheme.bodyMedium,
+                ),
 
-            // Warnings
-            for (final note in details.notes) ...[
-              const SizedBox(height: 8),
-              Text(note,
-                  style: theme.textTheme.bodySmall
-                      ?.copyWith(color: theme.colorScheme.error)),
+              // Warnings
+              for (final note in details.notes) ...[
+                const SizedBox(height: 8),
+                Text(
+                  note,
+                  style: theme.textTheme.bodySmall?.copyWith(
+                    color: theme.colorScheme.error,
+                  ),
+                ),
+              ],
+              const SizedBox(height: 12),
+              Row(
+                mainAxisAlignment: MainAxisAlignment.end,
+                children: [
+                  Text(
+                    'See details',
+                    style: theme.textTheme.labelLarge?.copyWith(
+                      color: theme.colorScheme.primary,
+                    ),
+                  ),
+                  Icon(Icons.chevron_right, color: theme.colorScheme.primary),
+                ],
+              ),
             ],
-          ],
+          ),
         ),
       ),
     );

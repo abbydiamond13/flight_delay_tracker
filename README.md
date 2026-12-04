@@ -33,11 +33,16 @@ Main
 **app.dart, main.dart**
     Registers the services and VMs with MultiProvider. Based on what we have done for all the MPs when coding this part of the app. Also added a mock home_screen file so we can test the app before coding the actual UI.
 
-
+UI/Views
+**search_screen.dart**
+    The flight search form, including the flight number plus 3 letter airport codes. Shows any results below it. Shows different states, including the spinner, and error message, no data, or the summary.
 
 Testing:
 VM unit test first
-- **flight_search_vm_test.dart** - VM unit test using a fake data source as well as the saved UA 4474 data to not max out our API credits. Makes sure the route shows the right delay numbers and states. 
+- **flight_search_vm_test.dart** 
+    VM unit test using a fake data source as well as the saved UA 4474 data to not max out our API credits. Makes sure the route shows the right delay numbers and states. 
+- **detail_screen.dart**
+    The details that pop up when you press a card. 
 
 
 
