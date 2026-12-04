@@ -1,8 +1,10 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
+
 import 'save_flight_drag.dart';
 import '../viewmodels/flight_delay_rows.dart';
 import '../viewmodels/flight_search_vm.dart';
+import 'motion.dart';
 
 //Delay details for the flight that was saerch. Takes the formatted values
 //from the VM and lays them out.
@@ -68,7 +70,7 @@ class DetailScreen extends StatelessWidget {
               children: [
                 FlightDragChip(query: details.query),
                 const SizedBox(height: 16),
-                
+
                 // overview
                 Text(details.routeLabel, style: theme.textTheme.headlineSmall),
                 const SizedBox(height: 4),
@@ -209,7 +211,7 @@ class _AirportCard extends StatelessWidget {
   }
 }
 
-// circle with on time percentage, will be animated later
+// circle with on time percentage
 class _OnTimeRing extends StatelessWidget {
   const _OnTimeRing({required this.fraction});
 
@@ -221,28 +223,24 @@ class _OnTimeRing extends StatelessWidget {
     return SizedBox(
       width: 72,
       height: 72,
-      child: Stack(
-        fit: StackFit.expand,
-        children: [
-          CircularProgressIndicator(
-            value: fraction,
-            strokeWidth: 8,
-            backgroundColor: theme.colorScheme.surfaceContainerHighest,
-            color: Colors.green.shade700,
-          ),
-          Center(
-            child: Text(
-              '${(fraction * 100).round()}%',
-              style: theme.textTheme.titleMedium,
-            ),
-          ),
-        ],
+      // counts from 0 up to fraction. it plays the first time it's built,
+      // so it runs every time the screen opens
+      child: TweenAnimationBuilder<double>(
+        tween: Tween(begin: 0, end: fraction),
+        duration: motionDuration(context, const Duration(milliseconds: 500)),
+        curve: Curves.easeOutCubic, // fast start, gentle stop (not linear)
+        builder: (context, value, _) => CircularProgressIndicator(
+          value: value,
+          strokeWidth: 8,
+          backgroundColor: theme.colorScheme.surfaceContainerHighest,
+          color: Colors.green.shade700,
+        ),
       ),
     );
   }
 }
 
-// a row of the chart. will be animated later.
+// a row of the chart
 class _DelayBar extends StatelessWidget {
   const _DelayBar({required this.bar});
 
@@ -271,9 +269,19 @@ class _DelayBar extends StatelessWidget {
               height: 8,
               color: theme.colorScheme.surfaceContainerHighest,
               alignment: Alignment.centerLeft,
-              child: FractionallySizedBox(
-                widthFactor: bar.fraction,
-                heightFactor: 1,
+              // bar grows from 0 to its width when the screen opens
+              child: TweenAnimationBuilder<double>(
+                tween: Tween(begin: 0, end: bar.fraction),
+                duration: motionDuration(
+                  context,
+                  const Duration(milliseconds: 400),
+                ),
+                curve: Curves.easeOut,
+                builder: (context, value, child) => FractionallySizedBox(
+                  widthFactor: value,
+                  heightFactor: 1,
+                  child: child,
+                ),
                 child: Container(color: severityColor(bar.severity)),
               ),
             ),

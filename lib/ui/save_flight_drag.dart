@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
+import 'motion.dart';
 import '../models/flight_query.dart';
 import '../viewmodels/flight_delay_builder.dart';
 import '../viewmodels/saved_flights_vm.dart';
@@ -122,7 +123,10 @@ class SaveDropZone extends StatelessWidget {
             padding: const EdgeInsets.fromLTRB(16, 8, 16, 16),
             // changes color when it's able to be dropped
             child: AnimatedContainer(
-              duration: const Duration(milliseconds: 250),
+              duration: motionDuration(
+                context,
+                const Duration(milliseconds: 250),
+              ),
               curve: Curves.easeOut,
               padding: EdgeInsets.symmetric(
                 horizontal: 16,

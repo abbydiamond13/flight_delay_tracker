@@ -36,9 +36,6 @@ Main
 UI/Views
 **search_screen.dart**
     The flight search form, including the flight number plus 3 letter airport codes. Shows any results below it. Shows different states, including the spinner, and error message, no data, or the summary.
-
-Testing:
-VM unit test first
 - **flight_search_vm_test.dart** 
     VM unit test using a fake data source as well as the saved UA 4474 data to not max out our API credits. Makes sure the route shows the right delay numbers and states. 
 - **detail_screen.dart**
@@ -47,6 +44,17 @@ VM unit test first
     Shows the bottom bar and can switch between screens.
 - **my_flights_screen.dart**
     The saved flights list. Tapping it runs the search again and opens the detail screen. Also will show instructions on how to save a flight if there is nothing there.
+
+## Advanced Feature 1: Gestures 
+- **save_flight_drag.dart**
+    On the detail screen, drag the flight card onto the drop zone at the bottom to save it to my Flights. The zone grows and highlights while a card is held over it. Basd on Pinkesh Darji's
+    [flutter_drag_and_drop](https://github.com/pinkeshdarji/flutter_drag_and_drop) from the course materials. Also, a user can swipe a saved flight to the left and remove it, along with an undo button.
+
+## Advanced Feature 2: Animation
+The animations added include detail_screen, search_screen, and save_flight_drag. The ring showing on time flights fill up, the delay bars grow, and the drop zone grows on hover. They are all implicit, and are all 200-500ms to not cause excess friction. 
+
+Testing:
+VM unit test first
 
 
 

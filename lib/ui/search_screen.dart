@@ -1,6 +1,7 @@
 import 'package:material_ui/material_ui.dart';
 import 'package:provider/provider.dart';
 
+import 'motion.dart';
 import '../viewmodels/flight_delay_rows.dart';
 import '../viewmodels/flight_search_vm.dart';
 import 'detail_screen.dart';
@@ -132,13 +133,41 @@ class _SearchScreenState extends State<SearchScreen> {
                 ),
                 const SizedBox(height: 24),
 
-                _buildResult(vm),
+                // fades between states
+                AnimatedSwitcher(
+                  duration: motionDuration(
+                    context,
+                    const Duration(milliseconds: 250),
+                  ),
+                  switchInCurve: Curves.easeOut,
+                  switchOutCurve: Curves.easeIn,
+                  // keeps the result card full width while fading
+                  layoutBuilder: (current, previous) => Stack(
+                    alignment: Alignment.topCenter,
+                    fit: StackFit.passthrough,
+                    children: [...previous, if (current != null) current],
+                  ),
+                  // key tells when the state changes
+                  child: KeyedSubtree(
+                    key: ValueKey(_stateName(vm)),
+                    child: _buildResult(vm),
+                  ),
+                ),
               ],
             ),
           ),
         ),
       ),
     );
+  }
+
+  // a name for each state, so AnimatedSwitcher knows when to fade
+  String _stateName(FlightSearchVM vm) {
+    if (vm.busy) return 'loading';
+    if (vm.error != null) return 'error';
+    if (vm.emptyMessage != null) return 'empty';
+    if (vm.result != null) return 'loaded';
+    return 'start';
   }
 
   // pick what to show based on state
