@@ -61,7 +61,7 @@ I used the delay endpoint of this API to get the delay statistics. It gives us t
 
 # MVVM Diagram
 
-![MVVM diagram](docs/mvvm_diagram.png)
+![MVVM diagram](docs/diagram.jpg)
 
 **How data flows:** a View calls a command on a ViewModel (like `search()`). The ViewModel asks a Service for data, the Service returns Models, and the ViewModel turns those Models into display-ready data. When the ViewModel calls `notifyListeners()`, the Views rebuild with the new state.
 
