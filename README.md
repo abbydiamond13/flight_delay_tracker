@@ -1,6 +1,13 @@
 For my final project, I decided to make an app that tracks how often a particular flight is delayed. This idea stemmed from the fact I fly the same route from Newark to Pittsburgh and back very often, and I feel like it has been delayed a disproportionate amount. This is true, since that flight is sent 4-5 times a day, while larger flights with more people to further destinations may only have one or two flights a day. So, when faced with which flights to delay, airlines and air traffic control may pick a smaller/more frequent route to delay instead.
 Furthermore, flights in the morning are less likely to delay than flights in the evening. This is especially the case for planes that fly multiple routes in one day, because a small delay in the morning can snowball into a large delay in the evening. This app is made for frequent travelers who want to get the most out of their traveling experience, and for non frequent travelers to make sure their important flights will not be delayed. It can also be used for people hunting for airline credits. After a pile of delays and cancellations, sometimes airlines offer lots of credit to travelers as a thank you, or to move to a later flight. This is great for travelers without important destinations and can afford an extra day. 
 
+# Screenshots
+
+| Search | Flight details |
+|---|---|
+| <img src="docs/screenshots/search.png" width="300" alt="Search screen showing a Result"> | <img src="docs/screenshots/detail.png" width="300" alt="Detail screen with on-time rings and delay bar charts"> |
+
+
 # MVVM Explanation:
 
 ## Models: Describe what the app's data looks like. 
