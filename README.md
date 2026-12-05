@@ -1,16 +1,17 @@
 For my final project, I decided to make an app that tracks how often a particular flight is delayed. This idea stemmed from the fact I fly the same route from Newark to Pittsburgh and back very often, and I feel like it has been delayed a disproportionate amount. This is true, since that flight is sent 4-5 times a day, while larger flights with more people to further destinations may only have one or two flights a day. So, when faced with which flights to delay, airlines and air traffic control may pick a smaller/more frequent route to delay instead.
 Furthermore, flights in the morning are less likely to delay than flights in the evening. This is especially the case for planes that fly multiple routes in one day, because a small delay in the morning can snowball into a large delay in the evening. This app is made for frequent travelers who want to get the most out of their traveling experience, and for non frequent travelers to make sure their important flights will not be delayed. It can also be used for people hunting for airline credits. After a pile of delays and cancellations, sometimes airlines offer lots of credit to travelers as a thank you, or to move to a later flight. This is great for travelers without important destinations and can afford an extra day. 
 
-## MVVM Explanation:
+# MVVM Explanation:
 
-# Models: Describe what the app's data looks like. 
+## Models: Describe what the app's data looks like. 
 - **flight_delay_stats.dart**
     This file turns the AeroDataBox JSON response into dart objects the app can work with later. The one roadblock in this part that I am glad I caught was that one flight number may have multiple origins and destinations, so this class made sure that it can parse it and choose the correct one in the ViewModel. Additionally, the JSON is nested unlike the examples we did in class, so there needed to be more layers. 
     - FlightDelayStats: the full response for one particular flight number.
     - DelayStats, DelayBracket, and DelayPercentile: The stats that the app will work with later, including median delay, number of flights, delay ranges, and percentiles.
 - **flight_query.dart**
     This file is so users can search using multiple facts (flight number, departure airport, and arrival airport). It also allows users to save flights for later (the hash code). It puts all the necessary data into one object. 
-# Services: Hand data to the VMs as models. 
+
+## Services: Hand data to the VMs as models. 
 - **flight_delay_source.dart**
     The interface both services follow, so the VM works with either one without knowing which it has. Also holds the shared error types and the JSON parsing function.
     Based on MP2's MessageService interface. JSON parsing happens on an isolate to prevent UI freezes.
@@ -21,7 +22,7 @@ Furthermore, flights in the morning are less likely to delay than flights in the
 - **config.dart** 
     Makes sure the API key is read as the app starts up, so it's not hardcoded into the code and therefore on github. 
 
-# ViewModels:
+## ViewModels:
 - **flight_delay_rows.dart**
     The display-ready classes the detail screen shows. Similar to MP3s PositionRow. All fields are final and pre-formatted.
 - **flight_delay_builder.dart**
@@ -31,7 +32,7 @@ Furthermore, flights in the morning are less likely to delay than flights in the
 - **flight_search_vm.dart**
     Controls the list of flights. The drag and drop gesture saves a flight, and swipe deletes it. Also makes sure the same flight can't be saved twice. 
 
-# UI/Views
+## UI/Views
 **search_screen.dart**
     The flight search form, including the flight number plus 3 letter airport codes. Shows any results below it. Shows different states, including the spinner, and error message, no data, or the summary.
 - **flight_search_vm_test.dart** 
@@ -43,25 +44,25 @@ Furthermore, flights in the morning are less likely to delay than flights in the
 - **my_flights_screen.dart**
     The saved flights list. Tapping it runs the search again and opens the detail screen. Also will show instructions on how to save a flight if there is nothing there.
 
-## Main
+# Main
 **app.dart, main.dart**
     Registers the services and VMs with MultiProvider. Based on what we have done for all the MPs when coding this part of the app. Also added a mock home_screen file so we can test the app before coding the actual UI.
 
 
-## Advanced Features
+# Advanced Features
 
-# Advanced Feature 1: Gestures 
+## Advanced Feature 1: Gestures 
 - **save_flight_drag.dart**
     On the detail screen, drag the flight card onto the drop zone at the bottom to save it to my Flights. The zone grows and highlights while a card is held over it. Basd on Pinkesh Darji's
     [flutter_drag_and_drop](https://github.com/pinkeshdarji/flutter_drag_and_drop) from the course materials. Also, a user can swipe a saved flight to the left and remove it, along with an undo button.
 
-# Advanced Feature 2: Animation
+## Advanced Feature 2: Animation
 The animations added include detail_screen, search_screen, and save_flight_drag. The ring showing on time flights fill up, the delay bars grow, and the drop zone grows on hover. They are all implicit, and are all 200-500ms to not cause excess friction. 
 
-## Testing:
+# Testing:
 VM unit test first
 
-
+### test
 
 Build Instructions: 
 Pass your personal API key on the command line
