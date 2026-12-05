@@ -34,9 +34,7 @@ Furthermore, flights in the morning are less likely to delay than flights in the
 
 ## UI/Views
 **search_screen.dart**
-    The flight search form, including the flight number plus 3 letter airport codes. Shows any results below it. Shows different states, including the spinner, and error message, no data, or the summary.
-- **flight_search_vm_test.dart** 
-    VM unit test using a fake data source as well as the saved UA 4474 data to not max out our API credits. Makes sure the route shows the right delay numbers and states. 
+    The flight search form, including the flight number plus 3 letter airport codes. Shows any results below it. Shows different states, including the spinner, and error message, no data, or the summary. 
 - **detail_screen.dart**
     The details that pop up when you press a card. 
 - **home_screen_dart**
@@ -60,10 +58,14 @@ Furthermore, flights in the morning are less likely to delay than flights in the
 The animations added include detail_screen, search_screen, and save_flight_drag. The ring showing on time flights fill up, the delay bars grow, and the drop zone grows on hover. They are all implicit, and are all 200-500ms to not cause excess friction. 
 
 # Testing:
-VM unit test first
-
-### test
-
+- **flight_search_vm_test.dart**
+    VM Unit test for FlightSearchVM. Fake data stands in for the API. Makes sure the math is done correctly, and states are managed correctly
+- **my_flights_screen_test.dart** - widget test for swipe to remove: swiping a saved flight removes it and shows Undo, and tapping
+  Undo brings it back.
+- **search_screen_test.dart** - widget tests for the search screen's error state (message + Try again button) and empty state.
+Both based on the widget tests discussed in class, and on the class github.
+    
+    
 Build Instructions: 
 Pass your personal API key on the command line
 
