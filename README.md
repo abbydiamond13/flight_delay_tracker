@@ -1,3 +1,8 @@
+# GRADER NOTES
+The ONLY flight that works for this app (mock data) without subscribing to the API is UA4474, from EWR to PIT. If you test other flights, it WILL NOT work, and just show the UA 4474 data. 
+
+# Pitch
+
 For my final project, I decided to make an app that tracks how often a particular flight is delayed. This idea stemmed from the fact I fly the same route from Newark to Pittsburgh and back very often, and I feel like it has been delayed a disproportionate amount. This is true, since that flight is sent 4-5 times a day, while larger flights with more people to further destinations may only have one or two flights a day. So, when faced with which flights to delay, airlines and air traffic control may pick a smaller/more frequent route to delay instead.
 Furthermore, flights in the morning are less likely to delay than flights in the evening. This is especially the case for planes that fly multiple routes in one day, because a small delay in the morning can snowball into a large delay in the evening. This app is made for frequent travelers who want to get the most out of their traveling experience, and for non frequent travelers to make sure their important flights will not be delayed. It can also be used for people hunting for airline credits. After a pile of delays and cancellations, sometimes airlines offer lots of credit to travelers as a thank you, or to move to a later flight. This is great for travelers without important destinations and can afford an extra day. 
 
@@ -6,6 +11,11 @@ Furthermore, flights in the morning are less likely to delay than flights in the
 | Search | Flight details |
 |---|---|
 | <img src="docs/screenshots/search.png" width="300" alt="Search screen showing a Result"> | <img src="docs/screenshots/detail.png" width="300" alt="Detail screen with on-time rings and delay bar charts"> |
+
+# API Used
+
+**[AeroDataBox](https://aerodatabox.com)**, accessed through RapidAPI (on the free Basic plan).
+I used the delay endpoint of this API to get the delay statistics. It gives us these stats, alongside airport and schedule. The entries include all the data we needed, included median delay, percentiles, flights counted, and how many flights were in each delay range. Without a key, the app loads a saved response for UA 4474 specifically for assets/mock/mock_delays.json so the app can be tested without paying.
 
 
 # MVVM Explanation:
@@ -49,6 +59,13 @@ Furthermore, flights in the morning are less likely to delay than flights in the
 - **my_flights_screen.dart**
     The saved flights list. Tapping it runs the search again and opens the detail screen. Also will show instructions on how to save a flight if there is nothing there.
 
+# MVVM Diagram
+
+
+**How data flows:** a View calls a command on a ViewModel (like `search()`). The ViewModel asks a Service for data, the Service returns Models, and the ViewModel turns those Models into display-ready rows. When the ViewModel calls `notifyListeners()`, the Views rebuild with the new state. Views never call Services or do math themselves.
+
+
+
 # Main
 **app.dart, main.dart**
     Registers the services and VMs with MultiProvider. Based on what we have done for all the MPs when coding this part of the app. Also added a mock home_screen file so we can test the app before coding the actual UI.
@@ -72,14 +89,40 @@ The animations added include detail_screen, search_screen, and save_flight_drag.
 - **search_screen_test.dart** - widget tests for the search screen's error state (message + Try again button) and empty state.
 Both based on the widget tests discussed in class, and on the class github.
     
-    
-Build Instructions: 
-Pass your personal API key on the command line
+# Build Instructions
 
-Possible edge cases:
-flight number that doesn't exist (especially when we are using mock data)
+### Setup
+```
+git clone https://github.com/YOUR-USERNAME/flight_delay_tracker.git
+cd flight_delay_tracker
+flutter pub get
+```
+
+### Run with mock data
+```
+open -a Simulator
+flutter run
+```
+Uses the UA 4474 data as mentioned earlier. Anything that is put into the search bar will return this data. 
+
+### Run with live data
+Sign up at [RapidAPI](https://rapidapi.com), search for AeroDataBox, and subscribe to the free Basic plan.
+Put your API key on the command line:
+```
+flutter run --dart-define=AERODATABOX_KEY=your_key_here
+```
+
+# Possible edge cases:
+**Flight number that doesn't exist (especially when we are using mock data)**
+The mock data test doesn't let us see if a particular flight number doesn't exist. The test tells us that the feature works, though, so it's okay!
 
 
-Future work: doing to/from search
+# Future work
+**Doing to/from search based on routes only**
+Right now, the API given has us ONLY able to search with flight numbers, and routes as a secondary. This would be great to edit the data so we can search by route instead of number.
+**Have flights save after closing the app**
+Right now, the flights only stay if you are in the same session. Having an account feature that saves flights would be worth looking into in the future. 
+**Compare flights side by side**
+So users can choose the route that they most want to. 
 
 
